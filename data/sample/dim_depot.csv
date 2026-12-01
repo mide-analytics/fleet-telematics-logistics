@@ -1,0 +1,13 @@
+depot_id,depot_name,region,nation,latitude,longitude,operating_pattern,is_pilot_depot,pilot_label
+NBY,Newbury (HQ),South East,England,51.401,-1.323,Day,True,"Pilot depots (NBY, SOU)"
+DIR,Daventry DIRFT hub,East Midlands,England,52.293,-1.162,24/7,False,Other depots
+AVM,Avonmouth (Bristol),South West,England,51.503,-2.699,24/7,False,Other depots
+THR,Thurrock (Essex),East of England,England,51.479,0.329,24/7,False,Other depots
+HAY,Hayes (West London),London,England,51.504,-0.421,Day,False,Other depots
+BHM,Birmingham (Castle Bromwich),West Midlands,England,52.507,-1.788,Day,False,Other depots
+MAN,Manchester (Trafford Park),North West,England,53.468,-2.324,Day,False,Other depots
+LDS,Leeds (Stourton),Yorkshire and The Humber,England,53.77,-1.523,Day,False,Other depots
+DON,Doncaster iPort,Yorkshire and The Humber,England,53.482,-1.099,24/7,False,Other depots
+GLA,Glasgow (Eurocentral),Scotland,Scotland,55.833,-3.979,Day,False,Other depots
+SOU,Southampton,South East,England,50.92,-1.43,Day,True,"Pilot depots (NBY, SOU)"
+CDF,Cardiff,Wales,Wales,51.482,-3.179,Day,False,Other depots

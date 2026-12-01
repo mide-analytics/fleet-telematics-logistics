@@ -1,0 +1,31 @@
+rule_version_id,rule_id,version,scope,effective_from,effective_to,threshold,unit,condition,change_ticket
+aSPD1,SPD,v1.0,Fleet,2024-11-01,2026-02-01,3.0,mph over limit,Speed >= posted limit + 3 mph for 10 s; single speed map,BASELINE
+aSPD2,SPD,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,6.0,mph over limit,"Speed >= posted limit + 6 mph (approx. 10% + 2) for 20 s; corrected speed map, 9 mis-mapped segments excluded",CHG-2611
+aSPD3,SPD,v2.0,Fleet,2026-02-02,,6.0,mph over limit,"Speed >= posted limit + 6 mph (approx. 10% + 2) for 20 s; corrected speed map, 9 mis-mapped segments excluded",CHG-2624
+aHBR1,HBR,v1.0,Fleet,2024-11-01,2026-02-01,0.3,g (decel),"Deceleration >= 0.30 g, all vehicle classes",BASELINE
+aHBR2,HBR,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,0.4,g (decel),"LCV >= 0.40 g, rigid/artic >= 0.30 g, >= 0.5 s; speed-hump geofences at depot gates exempt",CHG-2611
+aHBR3,HBR,v2.0,Fleet,2026-02-02,,0.4,g (decel),"LCV >= 0.40 g, rigid/artic >= 0.30 g, >= 0.5 s; speed-hump geofences at depot gates exempt",CHG-2624
+aHAC1,HAC,v1.0,Fleet,2024-11-01,2026-02-01,0.28,g (accel),"Acceleration >= 0.28 g, all powertrains",BASELINE
+aHAC2,HAC,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,0.33,g (accel),Diesel >= 0.33 g; electric vans >= 0.40 g (instant torque),CHG-2611
+aHAC3,HAC,v2.0,Fleet,2026-02-02,,0.33,g (accel),Diesel >= 0.33 g; electric vans >= 0.40 g (instant torque),CHG-2624
+aHCO1,HCO,v1.0,Fleet,2024-11-01,2026-02-01,0.3,g (lateral),Lateral >= 0.30 g,BASELINE
+aHCO2,HCO,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,0.35,g (lateral),Lateral >= 0.35 g,CHG-2611
+aHCO3,HCO,v2.0,Fleet,2026-02-02,,0.35,g (lateral),Lateral >= 0.35 g,CHG-2624
+aSBT1,SBT,v1.0,Fleet,2024-11-01,2026-02-01,5.0,seconds,Unbuckled for 5 s at any speed,BASELINE
+aSBT2,SBT,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,30.0,seconds,Unbuckled for 30 s above 10 mph (multi-drop yard moves exempt),CHG-2611
+aSBT3,SBT,v2.0,Fleet,2026-02-02,,30.0,seconds,Unbuckled for 30 s above 10 mph (multi-drop yard moves exempt),CHG-2624
+aCOL1,COL,v1.0,Fleet,2024-11-01,2026-02-01,1.8,g (impact),Impact >= 1.8 g,BASELINE
+aCOL2,COL,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,2.5,g (impact),Impact >= 2.5 g with speed drop >= 10 mph within 2 s (pothole / tail-lift filter),CHG-2611
+aCOL3,COL,v2.0,Fleet,2026-02-02,,2.5,g (impact),Impact >= 2.5 g with speed drop >= 10 mph within 2 s (pothole / tail-lift filter),CHG-2624
+aIDL1,IDL,v1.0,Fleet,2024-11-01,2026-02-01,3.0,minutes,Idling >= 3 min,BASELINE
+aIDL2,IDL,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,5.0,minutes,Idling >= 5 min; exempt when PTO / tail-lift active or first 10 min below 3 C (de-icing),CHG-2611
+aIDL3,IDL,v2.0,Fleet,2026-02-02,,5.0,minutes,Idling >= 5 min; exempt when PTO / tail-lift active or first 10 min below 3 C (de-icing),CHG-2624
+aAFH1,AFH,v1.0,Fleet,2024-11-01,2026-02-01,1.0,minutes outside window,Any movement outside 06:00-19:00 Mon-Fri,BASELINE
+aAFH2,AFH,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,15.0,minutes outside window,Outside the depot's rostered shift calendar for >= 15 min (night trunking and Saturday rounds authorised),CHG-2611
+aAFH3,AFH,v2.0,Fleet,2026-02-02,,15.0,minutes outside window,Outside the depot's rostered shift calendar for >= 15 min (night trunking and Saturday rounds authorised),CHG-2624
+aUNP1,UNP,v1.0,Fleet,2024-11-01,2026-02-01,1.0,minutes unplugged,Device power loss >= 1 min,BASELINE
+aUNP2,UNP,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,10.0,minutes unplugged,Power loss >= 10 min; suppressed when the vehicle has an open workshop work order,CHG-2611
+aUNP3,UNP,v2.0,Fleet,2026-02-02,,10.0,minutes unplugged,Power loss >= 10 min; suppressed when the vehicle has an open workshop work order,CHG-2624
+aENG1,ENG,v1.0,Fleet,2024-11-01,2026-02-01,1.0,occurrences in 24h,Any MIL-on fault,BASELINE
+aENG2,ENG,v2.0,"Pilot (NBY, SOU)",2025-12-01,2026-02-01,2.0,occurrences in 24h,"MIL-on fault seen >= 2 times in 24 h, or any high / critical severity fault",CHG-2611
+aENG3,ENG,v2.0,Fleet,2026-02-02,,2.0,occurrences in 24h,"MIL-on fault seen >= 2 times in 24 h, or any high / critical severity fault",CHG-2624

@@ -1,0 +1,203 @@
+{
+  "pre": {
+    "days": 395,
+    "alerts": 251671,
+    "alerts_per_day": 637.1417721518987,
+    "reviews_per_day": 544.2835443037975,
+    "fp_rate": 0.6727273572970157,
+    "genuine_per_day": 178.12911392405064,
+    "sla_met": 0.7180499739525191,
+    "median_h": 1.16,
+    "p90_h": 608.83,
+    "auto_closed_share": 0.145741861398413,
+    "escalated": 56732
+  },
+  "pilot": {
+    "days": 63,
+    "alerts": 43041,
+    "alerts_per_day": 683.1904761904761,
+    "reviews_per_day": 587.968253968254,
+    "fp_rate": 0.7006641110091247,
+    "genuine_per_day": 176.0,
+    "sla_met": 0.48693375087738244,
+    "median_h": 23.98,
+    "p90_h": 488.76,
+    "auto_closed_share": 0.13937873190678654,
+    "escalated": 8990
+  },
+  "post": {
+    "days": 272,
+    "alerts": 60849,
+    "alerts_per_day": 223.70955882352942,
+    "reviews_per_day": 216.0514705882353,
+    "fp_rate": 0.2005050591226304,
+    "genuine_per_day": 172.26470588235293,
+    "sla_met": 0.8937328305492518,
+    "median_h": 0.13,
+    "p90_h": 42.24,
+    "auto_closed_share": 0.03423227990599681,
+    "escalated": 37779
+  },
+  "alert_volume_change": -0.6488857447409748,
+  "fp_change_pp": -47.22222981743853,
+  "genuine_retained": 0.9670777678476629,
+  "hours_saved_month": 416.3076801625714,
+  "fte_released": 2.561893416385055,
+  "peak_backlog": 7879,
+  "peak_backlog_date": "2025-03-09",
+  "backlog_end": 159,
+  "backlog_post_avg": 67.51652892561984,
+  "post_sla_weekday": 0.964846058526356,
+  "post_sla_weekend": 0.28738621586475943,
+  "post_high_sla_weekend": 0.0,
+  "pre_low_p90_days": 30.185833333333335,
+  "top_noise_pre": {
+    "Multi-drop yard / low-speed move": 21641,
+    "Cold-start de-icing (< 3 C)": 17645,
+    "GPS drift / brief overshoot": 16015,
+    "Customer loading wait": 14357,
+    "Mis-mapped speed limit": 13339,
+    "Authorised night shift / early start": 12800,
+    "Speed humps at depot gate": 10541,
+    "Electric van instant torque": 10016
+  },
+  "top3_noise_share_pre": 0.3823592452517095,
+  "top_noise_post": {
+    "Customer loading wait": 3063,
+    "GPS drift / brief overshoot": 2233,
+    "Roundabout geometry": 1290,
+    "Loaded hill start / merge": 917,
+    "Junction stop-start": 730,
+    "Mis-mapped speed limit": 644
+  },
+  "fp_by_rule": {
+    "AFH": {
+      "pre": 0.9011546043368065,
+      "post": 0.2839016653449643
+    },
+    "COL": {
+      "pre": 0.8286516853932584,
+      "post": 0.39949748743718594
+    },
+    "ENG": {
+      "pre": 0.6063189568706119,
+      "post": 0.4482758620689655
+    },
+    "HAC": {
+      "pre": 0.6807736403967898,
+      "post": 0.24659231722428748
+    },
+    "HBR": {
+      "pre": 0.5105450364675026,
+      "post": 0.09756832797427653
+    },
+    "HCO": {
+      "pre": 0.3926424050632911,
+      "post": 0.20099719538797134
+    },
+    "IDL": {
+      "pre": 0.7302806060943267,
+      "post": 0.2580131848147306
+    },
+    "SBT": {
+      "pre": 0.762570915113288,
+      "post": 0.00421379463295631
+    },
+    "SPD": {
+      "pre": 0.611299693871176,
+      "post": 0.1872315501757126
+    },
+    "UNP": {
+      "pre": 0.9731358705011194,
+      "post": 0.900709219858156
+    }
+  },
+  "pilot_fp_pilot_depots": 0.19584837545126355,
+  "pilot_fp_other_depots": 0.7327858496525584,
+  "unp_post_alerts": 1023,
+  "unp_post_harness_share": 0.5927051671732523,
+  "unp_top7_share": 0.3910359021266865,
+  "hac_pre_ev_share_of_fp": 0.7608552390715384,
+  "idl_pre_cold_fp_share": 0.44811560341324663,
+  "mismapped_fp_pre": 13339,
+  "spd_fp_pre": 0.611299693871176,
+  "whatif_80": {
+    "alerts_per_month": 8314.375,
+    "fp_rate": 0.3525069533188002,
+    "genuine_capture": 0.9970213751061039
+  },
+  "whatif_100": {
+    "alerts_per_month": 6632.25,
+    "fp_rate": 0.20534132458818655,
+    "genuine_capture": 0.976070684466394
+  },
+  "whatif_120": {
+    "alerts_per_month": 5272.541666666667,
+    "fp_rate": 0.1218419326542386,
+    "genuine_capture": 0.8574967204259588
+  },
+  "fleet_safety_score": 84.8333439818631,
+  "fleet_raw_score": 67.22468261052387,
+  "drivers_scored": 1423,
+  "high_risk_validated": 120,
+  "high_risk_raw": 835,
+  "misflagged": 715,
+  "score_by_employment": {
+    "Agency": 78.5,
+    "Employed": 85.4
+  },
+  "score_by_tenure": {
+    "2-5 years": 85.3,
+    "5+ years": 85.9,
+    "6-24 months": 84.5,
+    "< 6 months": 80.4
+  },
+  "miles": 67123194.38,
+  "co2_t": 36623.79079,
+  "idle_cost": 523729.97400000005,
+  "idle_share": 0.129478840109024,
+  "utilisation": 0.8743978212190687,
+  "fleet_latest": 1195,
+  "idle_cost_winter_share": 0.33588182791309934,
+  "diesel_mpg": 19.54496972686755,
+  "gps_completeness": 0.9844668831002177,
+  "gap_per_100h_by_fw": {
+    "41.2": 215.8,
+    "43.1": 64.7
+  },
+  "completeness_by_fw": {
+    "41.2": 0.964,
+    "43.1": 0.9892
+  },
+  "completeness_first_month": 0.9833973038019614,
+  "completeness_last_month": 0.9886003525412008,
+  "completeness_h1_2025": 0.9835221372584474,
+  "completeness_post_fw": 0.9886065748482954,
+  "gap_by_depot_top": {
+    "GLA": 127.5,
+    "CDF": 115.9,
+    "MAN": 106.3
+  },
+  "unassigned_share": 0.019943901436955055,
+  "private_mode_alerts": 2675,
+  "dpf_urban_ratio": 2.859962831003278,
+  "dtc_events": 5151,
+  "hc_dtc_per_100vy": 60.587812642950546,
+  "top_dtc": {
+    "P2463": 725,
+    "P0562": 691,
+    "P2002": 678,
+    "P0401": 490,
+    "P20EE": 339
+  },
+  "aftertreatment_share": 0.46689963113958455,
+  "overdue_items": 79,
+  "inspection_items": 3051,
+  "overdue_by_depot": {
+    "GLA": 10,
+    "DIR": 9,
+    "HAY": 8
+  },
+  "due_14": 208,
+  "pmi_overdue": 9
+}

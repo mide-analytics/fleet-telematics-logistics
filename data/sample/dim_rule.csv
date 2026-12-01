@@ -1,0 +1,11 @@
+rule_id,rule_name,category,default_severity,unit,v1_threshold,v2_threshold,safety_weight,v1_logic,v2_logic,rule_order,rule_label
+SPD,Speeding over posted limit,Driver safety,Medium,mph over limit,3.0,6.0,1.0,Speed >= posted limit + 3 mph for 10 s; single speed map,"Speed >= posted limit + 6 mph (approx. 10% + 2) for 20 s; corrected speed map, 9 mis-mapped segments excluded",1,SPD - Speeding over posted limit
+HBR,Harsh braking,Driver safety,Medium,g (decel),0.3,0.4,0.8,"Deceleration >= 0.30 g, all vehicle classes","LCV >= 0.40 g, rigid/artic >= 0.30 g, >= 0.5 s; speed-hump geofences at depot gates exempt",2,HBR - Harsh braking
+HAC,Harsh acceleration,Driver safety,Medium,g (accel),0.28,0.33,0.5,"Acceleration >= 0.28 g, all powertrains",Diesel >= 0.33 g; electric vans >= 0.40 g (instant torque),3,HAC - Harsh acceleration
+HCO,Harsh cornering,Driver safety,Medium,g (lateral),0.3,0.35,0.6,Lateral >= 0.30 g,Lateral >= 0.35 g,4,HCO - Harsh cornering
+SBT,Seatbelt unbuckled in motion,Driver safety,High,seconds,5.0,30.0,1.2,Unbuckled for 5 s at any speed,Unbuckled for 30 s above 10 mph (multi-drop yard moves exempt),5,SBT - Seatbelt unbuckled in motion
+COL,Possible collision,Incident,High,g (impact),1.8,2.5,3.0,Impact >= 1.8 g,Impact >= 2.5 g with speed drop >= 10 mph within 2 s (pothole / tail-lift filter),6,COL - Possible collision
+IDL,Excessive idling,Efficiency,Low,minutes,3.0,5.0,0.0,Idling >= 3 min,Idling >= 5 min; exempt when PTO / tail-lift active or first 10 min below 3 C (de-icing),7,IDL - Excessive idling
+AFH,After-hours vehicle use,Compliance,Low,minutes outside window,1.0,15.0,0.0,Any movement outside 06:00-19:00 Mon-Fri,Outside the depot's rostered shift calendar for >= 15 min (night trunking and Saturday rounds authorised),8,AFH - After-hours vehicle use
+UNP,Device unplugged / tamper,Asset & data,High,minutes unplugged,1.0,10.0,0.0,Device power loss >= 1 min,Power loss >= 10 min; suppressed when the vehicle has an open workshop work order,9,UNP - Device unplugged / tamper
+ENG,Engine fault (MIL on),Vehicle health,Medium,occurrences in 24h,1.0,2.0,0.0,Any MIL-on fault,"MIL-on fault seen >= 2 times in 24 h, or any high / critical severity fault",10,ENG - Engine fault (MIL on)

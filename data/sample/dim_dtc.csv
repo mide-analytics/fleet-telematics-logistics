@@ -1,0 +1,23 @@
+dtc_code,description,system,severity,applies_to
+P2002,Diesel particulate filter efficiency below threshold,Aftertreatment,Medium,dLCV
+P2463,Diesel particulate filter soot accumulation,Aftertreatment,High,dLCV
+P0401,Exhaust gas recirculation flow insufficient,Emissions,Medium,dLCV
+P0299,Turbocharger underboost,Engine,Medium,diesel
+P0087,Fuel rail pressure too low,Fuel system,High,diesel
+P20EE,SCR NOx catalyst efficiency below threshold,Aftertreatment,Medium,dLCV
+P0562,System voltage low,Electrical,Low,all
+U0100,Lost communication with engine control module,Network,Medium,all
+C0035,Left front wheel speed sensor circuit,Brakes / ABS,High,all
+P0128,Coolant thermostat below regulating temperature,Cooling,Low,diesel
+P0AA6,High-voltage battery isolation fault,HV battery,Critical,ev
+P0A7F,Traction battery pack deterioration,HV battery,High,ev
+P1E00,On-board charger fault,Charging,Medium,ev
+SPN 3251 FMI 0,DPF differential pressure high,Aftertreatment,High,hgv
+SPN 4364 FMI 18,SCR conversion efficiency low,Aftertreatment,Medium,hgv
+SPN 3226 FMI 2,Aftertreatment outlet NOx sensor erratic,Aftertreatment,Medium,hgv
+SPN 1761 FMI 1,AdBlue (DEF) tank level very low,Aftertreatment,Medium,hgv
+SPN 100 FMI 1,Engine oil pressure very low,Engine,Critical,diesel
+SPN 110 FMI 0,Engine coolant temperature high,Cooling,Critical,hgv
+SPN 1569 FMI 31,Engine protection torque derate,Engine,High,hgv
+SPN 1067 FMI 2,ABS modulator valve fault,Brakes / ABS,High,hgv
+SPN 168 FMI 1,Battery potential (voltage) low,Electrical,Low,hgv

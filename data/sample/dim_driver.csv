@@ -1,0 +1,501 @@
+driver_key,depot_id,employment_type,shift_pattern,tenure_band
+DRV-67D5083A,NBY,Agency,Day,< 6 months
+DRV-F6E4B9CA,NBY,Employed,Day,< 6 months
+DRV-9B91A062,NBY,Employed,Early,6-24 months
+DRV-6C727496,NBY,Employed,Day,< 6 months
+DRV-7378DE4F,NBY,Agency,Day,2-5 years
+DRV-DDE5814A,NBY,Employed,Day,2-5 years
+DRV-EBBCC018,NBY,Employed,Day,2-5 years
+DRV-A510CAAB,NBY,Employed,Late,< 6 months
+DRV-4072A2D9,NBY,Employed,Early,2-5 years
+DRV-AD81B399,NBY,Employed,Early,5+ years
+DRV-52459236,NBY,Employed,Day,< 6 months
+DRV-03A96083,NBY,Employed,Early,6-24 months
+DRV-711677CF,NBY,Employed,Day,2-5 years
+DRV-67E01029,NBY,Employed,Day,5+ years
+DRV-20FA08BC,NBY,Employed,Day,5+ years
+DRV-9D1D71B8,NBY,Agency,Day,< 6 months
+DRV-A4450BB8,NBY,Employed,Day,6-24 months
+DRV-749131C5,NBY,Employed,Day,6-24 months
+DRV-C23451B1,NBY,Employed,Early,6-24 months
+DRV-59FE1BCA,NBY,Agency,Early,< 6 months
+DRV-6C3C81F3,NBY,Employed,Day,5+ years
+DRV-F4633C34,NBY,Employed,Late,2-5 years
+DRV-5CB2D42C,NBY,Employed,Day,5+ years
+DRV-F2DF8484,NBY,Employed,Day,< 6 months
+DRV-4693EB1E,NBY,Agency,Day,< 6 months
+DRV-9D76363E,NBY,Employed,Early,5+ years
+DRV-F2DD1C8D,NBY,Employed,Day,6-24 months
+DRV-6038A92F,NBY,Employed,Day,< 6 months
+DRV-84D63D0F,NBY,Agency,Late,< 6 months
+DRV-4F2295FC,NBY,Agency,Early,6-24 months
+DRV-D2E9D66E,NBY,Employed,Early,6-24 months
+DRV-10774EF3,NBY,Employed,Day,2-5 years
+DRV-86F0230E,NBY,Employed,Early,< 6 months
+DRV-E05CB495,NBY,Employed,Day,2-5 years
+DRV-F7AB0D56,NBY,Agency,Day,< 6 months
+DRV-7ACE52EE,NBY,Employed,Day,2-5 years
+DRV-B152ED53,NBY,Employed,Early,5+ years
+DRV-3B0849D7,NBY,Employed,Day,2-5 years
+DRV-80381EB5,NBY,Employed,Early,< 6 months
+DRV-B35D76E1,NBY,Employed,Day,2-5 years
+DRV-A9527187,NBY,Employed,Early,2-5 years
+DRV-BC936E4A,NBY,Employed,Day,6-24 months
+DRV-99A7D2D7,NBY,Employed,Day,6-24 months
+DRV-968BCC02,NBY,Employed,Late,6-24 months
+DRV-BF379353,NBY,Employed,Early,2-5 years
+DRV-7B02A2AD,NBY,Employed,Day,6-24 months
+DRV-C80B125C,NBY,Employed,Day,5+ years
+DRV-187CED92,NBY,Employed,Early,2-5 years
+DRV-F71D614A,NBY,Employed,Early,2-5 years
+DRV-7DBC104D,NBY,Employed,Day,2-5 years
+DRV-AB2C1C16,NBY,Employed,Day,6-24 months
+DRV-F62CC52C,NBY,Employed,Day,5+ years
+DRV-7143AAAA,NBY,Employed,Day,6-24 months
+DRV-D8966690,NBY,Employed,Early,5+ years
+DRV-5F557912,NBY,Employed,Day,6-24 months
+DRV-5B3943DC,NBY,Employed,Day,6-24 months
+DRV-E9646521,NBY,Employed,Day,< 6 months
+DRV-081E2A55,NBY,Employed,Early,6-24 months
+DRV-BC48CA67,NBY,Employed,Day,5+ years
+DRV-04FEEA15,NBY,Employed,Day,6-24 months
+DRV-24FB7DDF,NBY,Employed,Day,6-24 months
+DRV-53A66E81,NBY,Agency,Day,< 6 months
+DRV-CF64CD0C,NBY,Employed,Early,2-5 years
+DRV-68F8B16B,NBY,Employed,Early,6-24 months
+DRV-A2E7A229,NBY,Employed,Day,2-5 years
+DRV-CD18C2BE,NBY,Employed,Early,6-24 months
+DRV-00133D46,NBY,Employed,Day,5+ years
+DRV-8AF26A0B,NBY,Employed,Early,5+ years
+DRV-FA4DF588,NBY,Employed,Early,6-24 months
+DRV-E84C38D3,NBY,Employed,Day,6-24 months
+DRV-D48D3494,NBY,Employed,Day,6-24 months
+DRV-DD140F8B,NBY,Employed,Early,2-5 years
+DRV-F8ED6621,NBY,Employed,Early,< 6 months
+DRV-7BB43E52,NBY,Employed,Day,< 6 months
+DRV-01F49F5D,NBY,Employed,Early,2-5 years
+DRV-4DDAA282,NBY,Employed,Late,2-5 years
+DRV-09B96FB0,NBY,Employed,Day,5+ years
+DRV-5F5F4159,NBY,Employed,Early,2-5 years
+DRV-554D3012,NBY,Employed,Early,6-24 months
+DRV-38A41936,NBY,Employed,Day,2-5 years
+DRV-27197B6E,NBY,Agency,Early,2-5 years
+DRV-31E35219,NBY,Employed,Day,2-5 years
+DRV-B264CA38,NBY,Employed,Early,5+ years
+DRV-001159F9,NBY,Employed,Early,5+ years
+DRV-DBCF8BE2,NBY,Employed,Early,< 6 months
+DRV-54472968,NBY,Employed,Day,< 6 months
+DRV-B77AA2DB,NBY,Agency,Late,< 6 months
+DRV-88F3CB38,NBY,Employed,Day,5+ years
+DRV-75E4E884,NBY,Employed,Early,6-24 months
+DRV-3A4F0631,NBY,Agency,Early,6-24 months
+DRV-B150C84D,NBY,Employed,Early,2-5 years
+DRV-FFC54D15,NBY,Employed,Early,2-5 years
+DRV-ED19428C,NBY,Employed,Early,5+ years
+DRV-CB862CEA,NBY,Employed,Day,< 6 months
+DRV-50AF38D6,NBY,Employed,Day,5+ years
+DRV-70244305,NBY,Employed,Early,5+ years
+DRV-39335F36,NBY,Employed,Early,5+ years
+DRV-A2156D50,NBY,Employed,Early,< 6 months
+DRV-9726AFE1,NBY,Employed,Early,6-24 months
+DRV-13CD66D5,NBY,Employed,Day,6-24 months
+DRV-8FE7403C,NBY,Employed,Early,6-24 months
+DRV-B99FD4CA,NBY,Employed,Day,2-5 years
+DRV-BE5AD2CE,NBY,Agency,Day,6-24 months
+DRV-29054C6B,NBY,Agency,Day,2-5 years
+DRV-816FEB8C,NBY,Employed,Day,2-5 years
+DRV-F47D6494,NBY,Employed,Early,6-24 months
+DRV-1EC46847,NBY,Employed,Late,6-24 months
+DRV-3123DECE,NBY,Employed,Day,2-5 years
+DRV-7A21E247,NBY,Employed,Day,5+ years
+DRV-34205980,NBY,Agency,Day,< 6 months
+DRV-0E49F2A4,NBY,Employed,Day,< 6 months
+DRV-5FD21476,NBY,Employed,Day,6-24 months
+DRV-E1E67077,NBY,Agency,Late,6-24 months
+DRV-85119119,NBY,Employed,Day,< 6 months
+DRV-7382335A,NBY,Employed,Early,2-5 years
+DRV-BCBA0598,NBY,Employed,Day,5+ years
+DRV-5AE91AE6,NBY,Agency,Day,2-5 years
+DRV-384C8085,NBY,Employed,Day,5+ years
+DRV-F26C12D5,NBY,Employed,Early,2-5 years
+DRV-76295FFD,NBY,Agency,Late,< 6 months
+DRV-D2C1AA9F,NBY,Agency,Early,2-5 years
+DRV-AAA3FAF0,NBY,Agency,Early,6-24 months
+DRV-08F9D8F7,NBY,Employed,Day,5+ years
+DRV-BCE301EA,NBY,Employed,Day,< 6 months
+DRV-DC102375,NBY,Agency,Day,< 6 months
+DRV-E6951550,NBY,Employed,Day,2-5 years
+DRV-FB262C19,NBY,Employed,Day,< 6 months
+DRV-8ED4C25C,NBY,Employed,Early,5+ years
+DRV-52060534,NBY,Employed,Day,5+ years
+DRV-C4047B38,NBY,Employed,Early,6-24 months
+DRV-B97444F2,NBY,Employed,Day,5+ years
+DRV-3F8E5CEC,NBY,Agency,Day,< 6 months
+DRV-144C6CC3,NBY,Employed,Day,5+ years
+DRV-C0B49828,DIR,Employed,Day,5+ years
+DRV-11A42C7D,DIR,Agency,Night,< 6 months
+DRV-BE2711D7,DIR,Employed,Early,5+ years
+DRV-3F19E938,DIR,Employed,Early,2-5 years
+DRV-73EA0E15,DIR,Agency,Early,6-24 months
+DRV-DDCE14C7,DIR,Employed,Day,5+ years
+DRV-FDA0165B,DIR,Employed,Early,5+ years
+DRV-8A28745A,DIR,Employed,Day,5+ years
+DRV-79927613,DIR,Employed,Early,6-24 months
+DRV-8B34A3D3,DIR,Agency,Early,6-24 months
+DRV-D7E11D6B,DIR,Employed,Day,5+ years
+DRV-051C84F7,DIR,Employed,Late,< 6 months
+DRV-4A4023AE,DIR,Employed,Late,6-24 months
+DRV-8ECE292F,DIR,Employed,Early,6-24 months
+DRV-99D99C8C,DIR,Employed,Early,6-24 months
+DRV-1581FD26,DIR,Employed,Early,2-5 years
+DRV-D91FC76D,DIR,Employed,Late,2-5 years
+DRV-86288348,DIR,Employed,Night,6-24 months
+DRV-07DCE061,DIR,Employed,Day,< 6 months
+DRV-D758771E,DIR,Employed,Day,2-5 years
+DRV-EE779BF6,DIR,Employed,Early,2-5 years
+DRV-2ECCFB85,DIR,Employed,Night,2-5 years
+DRV-856EA8EE,DIR,Employed,Early,6-24 months
+DRV-2D046147,DIR,Agency,Day,2-5 years
+DRV-74A86D9B,DIR,Employed,Day,5+ years
+DRV-30C2A483,DIR,Employed,Early,5+ years
+DRV-C6B3605D,DIR,Employed,Night,6-24 months
+DRV-2ADDDCF5,DIR,Employed,Day,< 6 months
+DRV-2FE71632,DIR,Employed,Early,2-5 years
+DRV-5F3A9888,DIR,Employed,Day,5+ years
+DRV-84D6B62A,DIR,Employed,Day,2-5 years
+DRV-BBFF1DB7,DIR,Employed,Early,5+ years
+DRV-282F8E86,DIR,Employed,Day,5+ years
+DRV-0C632D78,DIR,Employed,Early,5+ years
+DRV-C8136DE5,DIR,Employed,Night,2-5 years
+DRV-C524ACDC,DIR,Employed,Day,5+ years
+DRV-2D089D02,DIR,Employed,Early,5+ years
+DRV-DEC368F3,DIR,Employed,Day,2-5 years
+DRV-CA5C2428,DIR,Employed,Early,2-5 years
+DRV-2A09F7C0,DIR,Employed,Early,6-24 months
+DRV-AF6B9A7F,DIR,Agency,Early,< 6 months
+DRV-6B1E47CF,DIR,Employed,Early,2-5 years
+DRV-FA2714C0,DIR,Agency,Late,< 6 months
+DRV-71704D2F,DIR,Agency,Day,6-24 months
+DRV-1A9A3C21,DIR,Employed,Night,< 6 months
+DRV-0984E4F1,DIR,Agency,Early,< 6 months
+DRV-D5C394B3,DIR,Employed,Day,< 6 months
+DRV-5E7ADA27,DIR,Employed,Early,< 6 months
+DRV-30B186BB,DIR,Employed,Early,2-5 years
+DRV-19E59C27,DIR,Employed,Day,2-5 years
+DRV-D191997A,DIR,Employed,Night,5+ years
+DRV-2B3C5FB2,DIR,Employed,Late,5+ years
+DRV-7C515173,DIR,Employed,Late,5+ years
+DRV-A7554640,DIR,Employed,Day,5+ years
+DRV-9052F5CD,DIR,Employed,Late,2-5 years
+DRV-E754760F,DIR,Employed,Late,5+ years
+DRV-E5887E23,DIR,Employed,Night,5+ years
+DRV-3FC6803C,DIR,Employed,Day,6-24 months
+DRV-BC015280,DIR,Employed,Day,6-24 months
+DRV-87B25F91,DIR,Employed,Day,< 6 months
+DRV-26EB8C89,DIR,Employed,Late,5+ years
+DRV-BF81E9AA,DIR,Agency,Night,< 6 months
+DRV-52DF5224,DIR,Employed,Day,2-5 years
+DRV-AADC9174,DIR,Employed,Late,2-5 years
+DRV-0E344668,DIR,Employed,Night,5+ years
+DRV-F3A40EB1,DIR,Employed,Early,6-24 months
+DRV-4A9912DA,DIR,Employed,Day,6-24 months
+DRV-366C46BC,DIR,Employed,Early,< 6 months
+DRV-CD991D0C,DIR,Employed,Early,6-24 months
+DRV-665B1F9B,DIR,Employed,Day,2-5 years
+DRV-BC2AC20D,DIR,Employed,Early,< 6 months
+DRV-0668543F,DIR,Employed,Late,5+ years
+DRV-63C2F990,DIR,Employed,Night,< 6 months
+DRV-0FECBBC0,DIR,Employed,Day,2-5 years
+DRV-34F19DD7,DIR,Employed,Day,< 6 months
+DRV-115FBDBF,DIR,Employed,Day,2-5 years
+DRV-C13166E9,DIR,Employed,Late,5+ years
+DRV-C24B07CB,DIR,Employed,Late,6-24 months
+DRV-7A9A60AD,DIR,Employed,Day,2-5 years
+DRV-681EC6D6,DIR,Employed,Night,2-5 years
+DRV-6C156E8B,DIR,Employed,Late,5+ years
+DRV-487DB407,DIR,Employed,Late,6-24 months
+DRV-20A3DCA1,DIR,Employed,Day,5+ years
+DRV-5D2A66B9,DIR,Employed,Late,5+ years
+DRV-8E30429C,DIR,Employed,Day,5+ years
+DRV-B705CEB2,DIR,Employed,Early,2-5 years
+DRV-25108F3F,DIR,Employed,Day,5+ years
+DRV-FEFE4FB4,DIR,Employed,Late,5+ years
+DRV-5B3FC4D7,DIR,Agency,Early,2-5 years
+DRV-164AA177,DIR,Employed,Day,6-24 months
+DRV-96A406B2,DIR,Employed,Day,2-5 years
+DRV-ACA13D3E,DIR,Employed,Day,2-5 years
+DRV-BF32C892,DIR,Agency,Day,< 6 months
+DRV-1EC15E5A,DIR,Employed,Day,6-24 months
+DRV-8664CF18,DIR,Agency,Late,< 6 months
+DRV-FCC34E08,DIR,Employed,Day,6-24 months
+DRV-7E097AA2,DIR,Employed,Late,2-5 years
+DRV-008EA9F0,DIR,Employed,Day,5+ years
+DRV-26F82763,DIR,Agency,Day,6-24 months
+DRV-6223F35B,DIR,Employed,Day,6-24 months
+DRV-2083B6F2,DIR,Agency,Early,< 6 months
+DRV-E983AF1A,DIR,Agency,Day,6-24 months
+DRV-1EB0F5EC,DIR,Employed,Day,5+ years
+DRV-4CB86C7D,DIR,Employed,Day,2-5 years
+DRV-2B3A3EBE,DIR,Employed,Late,6-24 months
+DRV-6CA31E42,DIR,Employed,Day,6-24 months
+DRV-ACC5B166,DIR,Employed,Early,2-5 years
+DRV-31F76C9E,DIR,Agency,Day,6-24 months
+DRV-5634FFD0,DIR,Agency,Early,< 6 months
+DRV-73AD13FF,DIR,Employed,Early,6-24 months
+DRV-352B7C9D,DIR,Employed,Day,5+ years
+DRV-45D632EF,DIR,Employed,Day,6-24 months
+DRV-0B41CCD3,DIR,Employed,Night,5+ years
+DRV-D5C9B582,DIR,Employed,Early,6-24 months
+DRV-E5AC1278,DIR,Employed,Early,6-24 months
+DRV-E9DD755B,DIR,Employed,Early,2-5 years
+DRV-7C2D8D7B,DIR,Employed,Night,6-24 months
+DRV-4B45B6A1,DIR,Employed,Day,< 6 months
+DRV-E9251419,DIR,Employed,Early,6-24 months
+DRV-6954A793,DIR,Agency,Day,6-24 months
+DRV-48765C2E,DIR,Employed,Late,6-24 months
+DRV-60AD653D,DIR,Employed,Night,5+ years
+DRV-6FCA0B10,DIR,Employed,Early,5+ years
+DRV-1E1FB3FC,DIR,Agency,Day,6-24 months
+DRV-17516819,DIR,Employed,Day,< 6 months
+DRV-30D88261,DIR,Employed,Late,5+ years
+DRV-8835997A,DIR,Employed,Night,2-5 years
+DRV-9BFD6126,DIR,Employed,Early,2-5 years
+DRV-DD806FB3,DIR,Employed,Day,2-5 years
+DRV-015612B1,DIR,Employed,Day,5+ years
+DRV-E47ECCD0,DIR,Employed,Early,2-5 years
+DRV-CB4D1392,DIR,Employed,Early,6-24 months
+DRV-48648A3E,DIR,Employed,Night,5+ years
+DRV-3B0A1C4E,DIR,Agency,Early,< 6 months
+DRV-2C77F8A9,DIR,Employed,Early,5+ years
+DRV-7275A20A,DIR,Employed,Early,6-24 months
+DRV-AA65B1D3,DIR,Employed,Day,2-5 years
+DRV-85580323,DIR,Employed,Day,2-5 years
+DRV-913EF0A3,DIR,Employed,Night,< 6 months
+DRV-D4DC43D9,DIR,Employed,Early,6-24 months
+DRV-31C6BD30,DIR,Agency,Late,< 6 months
+DRV-069BF1F2,DIR,Employed,Night,2-5 years
+DRV-B1581EA2,DIR,Employed,Day,2-5 years
+DRV-2D586CA8,DIR,Employed,Early,5+ years
+DRV-926300FC,DIR,Employed,Day,2-5 years
+DRV-6AB150F3,DIR,Employed,Day,6-24 months
+DRV-72D9E09F,DIR,Employed,Day,2-5 years
+DRV-4ABEDC0C,DIR,Employed,Night,< 6 months
+DRV-9F3E2CBD,DIR,Employed,Early,2-5 years
+DRV-E1185E4B,DIR,Agency,Day,< 6 months
+DRV-736EA320,DIR,Employed,Day,5+ years
+DRV-0CD64C67,DIR,Employed,Night,6-24 months
+DRV-41CC06C7,DIR,Employed,Early,< 6 months
+DRV-B394AEB0,DIR,Employed,Day,6-24 months
+DRV-1D27DEDF,DIR,Employed,Day,< 6 months
+DRV-FD75FFE8,DIR,Employed,Early,5+ years
+DRV-AC9EC68E,DIR,Employed,Night,2-5 years
+DRV-ADA74487,DIR,Employed,Day,< 6 months
+DRV-930D5070,DIR,Agency,Day,6-24 months
+DRV-48519C11,DIR,Employed,Early,6-24 months
+DRV-AFAF0DCE,DIR,Employed,Late,5+ years
+DRV-ED1D73E7,DIR,Employed,Late,2-5 years
+DRV-0060AC02,DIR,Agency,Day,< 6 months
+DRV-073BF530,AVM,Employed,Day,5+ years
+DRV-5DA2BE25,AVM,Agency,Day,2-5 years
+DRV-E674010F,AVM,Employed,Late,5+ years
+DRV-5639411E,AVM,Employed,Day,5+ years
+DRV-9F73EF56,AVM,Employed,Night,2-5 years
+DRV-60457199,AVM,Employed,Late,2-5 years
+DRV-B4862E4C,AVM,Employed,Early,6-24 months
+DRV-5D0BD3BE,AVM,Employed,Night,6-24 months
+DRV-AB96321F,AVM,Employed,Early,< 6 months
+DRV-BD38070F,AVM,Employed,Early,6-24 months
+DRV-D80CD5D6,AVM,Employed,Day,< 6 months
+DRV-438A9686,AVM,Employed,Day,2-5 years
+DRV-D2C7B28E,AVM,Employed,Night,6-24 months
+DRV-1739D102,AVM,Employed,Early,5+ years
+DRV-64B23B7E,AVM,Employed,Night,2-5 years
+DRV-FC498C2E,AVM,Employed,Night,6-24 months
+DRV-8E4C43D5,AVM,Employed,Late,5+ years
+DRV-1CFE7943,AVM,Employed,Day,2-5 years
+DRV-A3E00C5F,AVM,Employed,Day,2-5 years
+DRV-40167863,AVM,Agency,Early,2-5 years
+DRV-9BDC8879,AVM,Employed,Day,6-24 months
+DRV-0880FD3F,AVM,Employed,Day,5+ years
+DRV-629EF767,AVM,Employed,Early,5+ years
+DRV-76E55C84,AVM,Employed,Night,2-5 years
+DRV-C1922A29,AVM,Employed,Day,5+ years
+DRV-A63E1B85,AVM,Employed,Day,5+ years
+DRV-60BF714C,AVM,Employed,Early,2-5 years
+DRV-A74F5D0A,AVM,Employed,Day,2-5 years
+DRV-0599818D,AVM,Employed,Night,2-5 years
+DRV-F29900F9,AVM,Agency,Late,6-24 months
+DRV-81EA4F18,AVM,Employed,Day,2-5 years
+DRV-F9C93C98,AVM,Employed,Early,2-5 years
+DRV-57D8B0E6,AVM,Employed,Day,2-5 years
+DRV-3F6B49D9,AVM,Employed,Night,5+ years
+DRV-C382D344,AVM,Employed,Day,5+ years
+DRV-CC3677D9,AVM,Employed,Day,2-5 years
+DRV-71B9D7CF,AVM,Employed,Late,5+ years
+DRV-D52C70ED,AVM,Agency,Late,2-5 years
+DRV-669356F8,AVM,Employed,Late,2-5 years
+DRV-1E26EC80,AVM,Employed,Early,< 6 months
+DRV-35023643,AVM,Employed,Day,5+ years
+DRV-5B5A789D,AVM,Employed,Late,2-5 years
+DRV-3EC698EF,AVM,Employed,Day,2-5 years
+DRV-D887A4BD,AVM,Employed,Day,5+ years
+DRV-4987FD3B,AVM,Employed,Night,2-5 years
+DRV-54363BF9,AVM,Employed,Night,5+ years
+DRV-D5AC4F94,AVM,Employed,Day,5+ years
+DRV-B2794519,AVM,Employed,Day,2-5 years
+DRV-396F57B0,AVM,Employed,Day,< 6 months
+DRV-48048B62,AVM,Employed,Day,6-24 months
+DRV-B18A842C,AVM,Employed,Late,5+ years
+DRV-57F92D26,AVM,Agency,Early,< 6 months
+DRV-3720FB57,AVM,Employed,Late,2-5 years
+DRV-DC7BE125,AVM,Employed,Night,2-5 years
+DRV-77357868,AVM,Employed,Early,5+ years
+DRV-29A6215B,AVM,Employed,Early,5+ years
+DRV-D013E916,AVM,Employed,Day,6-24 months
+DRV-50F1DA4F,AVM,Employed,Day,2-5 years
+DRV-B07DC7BE,AVM,Employed,Early,2-5 years
+DRV-9C55839A,AVM,Employed,Late,2-5 years
+DRV-D324677A,AVM,Employed,Night,2-5 years
+DRV-D50F8CEF,AVM,Employed,Early,2-5 years
+DRV-99EC9D1D,AVM,Employed,Day,2-5 years
+DRV-8CA72467,AVM,Employed,Night,6-24 months
+DRV-0CE40BFB,AVM,Employed,Day,< 6 months
+DRV-5B1CA077,AVM,Employed,Day,2-5 years
+DRV-FDCDA223,AVM,Employed,Day,2-5 years
+DRV-A18964BB,AVM,Agency,Day,< 6 months
+DRV-1FAC4725,AVM,Employed,Late,< 6 months
+DRV-8EF3729A,AVM,Employed,Late,5+ years
+DRV-42995273,AVM,Employed,Late,< 6 months
+DRV-71FFECDD,AVM,Employed,Early,5+ years
+DRV-901D907E,AVM,Employed,Late,6-24 months
+DRV-E25F499D,AVM,Employed,Day,2-5 years
+DRV-75159DA5,AVM,Employed,Late,5+ years
+DRV-4117F77F,AVM,Employed,Early,< 6 months
+DRV-ED7F1DCD,AVM,Employed,Day,5+ years
+DRV-55F7BE7C,AVM,Employed,Day,< 6 months
+DRV-318B5CD6,AVM,Employed,Day,6-24 months
+DRV-57EE809A,AVM,Agency,Day,< 6 months
+DRV-EACB823F,AVM,Agency,Day,2-5 years
+DRV-656A4D6B,AVM,Employed,Early,5+ years
+DRV-B76CC8E6,AVM,Employed,Late,6-24 months
+DRV-49C0AF54,AVM,Employed,Day,5+ years
+DRV-DFDC2D1C,AVM,Employed,Early,6-24 months
+DRV-EB0962E9,AVM,Employed,Late,2-5 years
+DRV-4CDCEF0A,AVM,Employed,Day,6-24 months
+DRV-E3F6EE76,AVM,Agency,Late,6-24 months
+DRV-A3B48172,AVM,Agency,Day,2-5 years
+DRV-8A0DB44C,AVM,Employed,Day,5+ years
+DRV-6BBD1170,AVM,Employed,Night,2-5 years
+DRV-9AADDA24,AVM,Employed,Day,< 6 months
+DRV-DA34440E,AVM,Agency,Late,5+ years
+DRV-F8540D41,AVM,Employed,Day,2-5 years
+DRV-5E12FFD7,AVM,Agency,Day,< 6 months
+DRV-155BF29A,AVM,Employed,Night,5+ years
+DRV-FBE13505,AVM,Employed,Day,5+ years
+DRV-52D03F43,AVM,Agency,Day,< 6 months
+DRV-E3377333,AVM,Employed,Day,5+ years
+DRV-E38561F0,AVM,Agency,Day,6-24 months
+DRV-5221DF37,AVM,Agency,Day,< 6 months
+DRV-51002F22,AVM,Employed,Early,< 6 months
+DRV-68C0F2A8,AVM,Agency,Day,< 6 months
+DRV-B52A76E7,AVM,Agency,Night,6-24 months
+DRV-03DFEC5E,AVM,Employed,Late,2-5 years
+DRV-1692997F,AVM,Employed,Day,6-24 months
+DRV-FCC2D968,AVM,Agency,Day,< 6 months
+DRV-8FA1D4CC,AVM,Employed,Day,< 6 months
+DRV-C75A956C,AVM,Employed,Day,< 6 months
+DRV-77EEE2C5,AVM,Agency,Night,< 6 months
+DRV-CE9ABB60,AVM,Employed,Day,6-24 months
+DRV-7D481E27,AVM,Employed,Late,< 6 months
+DRV-C2AACFCC,AVM,Employed,Day,5+ years
+DRV-7506A261,AVM,Employed,Day,< 6 months
+DRV-B66C42C8,AVM,Employed,Early,5+ years
+DRV-557AFF52,AVM,Agency,Day,< 6 months
+DRV-0573E81B,AVM,Employed,Night,5+ years
+DRV-0063F079,AVM,Employed,Night,5+ years
+DRV-9A92482F,THR,Employed,Day,2-5 years
+DRV-3FBA01C9,THR,Agency,Early,6-24 months
+DRV-4F4087F0,THR,Employed,Night,5+ years
+DRV-5DCC471F,THR,Employed,Day,2-5 years
+DRV-C869B610,THR,Employed,Night,5+ years
+DRV-0E4938B1,THR,Employed,Late,< 6 months
+DRV-484C71B0,THR,Employed,Early,5+ years
+DRV-9B23DEDB,THR,Employed,Early,5+ years
+DRV-1E8E2129,THR,Employed,Early,2-5 years
+DRV-FA2ABE2C,THR,Employed,Day,6-24 months
+DRV-BFF4A53D,THR,Employed,Early,< 6 months
+DRV-55689508,THR,Employed,Late,2-5 years
+DRV-D7B22149,THR,Employed,Early,< 6 months
+DRV-98B999E5,THR,Employed,Day,6-24 months
+DRV-BE6C6D8B,THR,Employed,Late,6-24 months
+DRV-22A45ED8,THR,Agency,Early,< 6 months
+DRV-72F32101,THR,Employed,Night,5+ years
+DRV-4B04BF75,THR,Employed,Early,2-5 years
+DRV-BD45CB3E,THR,Employed,Late,6-24 months
+DRV-F0B70E7F,THR,Employed,Late,5+ years
+DRV-AF8F1D1B,THR,Employed,Early,2-5 years
+DRV-85D0B84B,THR,Employed,Night,5+ years
+DRV-8B0331E8,THR,Employed,Early,< 6 months
+DRV-08A48472,THR,Employed,Late,2-5 years
+DRV-31DEE24C,THR,Employed,Day,2-5 years
+DRV-264958A8,THR,Employed,Early,2-5 years
+DRV-EDBEE7D9,THR,Employed,Late,2-5 years
+DRV-7A97E185,THR,Agency,Day,5+ years
+DRV-16C189C1,THR,Agency,Late,6-24 months
+DRV-3B7C86F3,THR,Employed,Late,2-5 years
+DRV-57FB5F3D,THR,Employed,Day,6-24 months
+DRV-D2319190,THR,Employed,Early,6-24 months
+DRV-3794C3CC,THR,Employed,Late,< 6 months
+DRV-384905CE,THR,Employed,Night,6-24 months
+DRV-F78198BD,THR,Employed,Late,2-5 years
+DRV-09F62C62,THR,Employed,Day,5+ years
+DRV-53932B4C,THR,Employed,Early,6-24 months
+DRV-E84E9797,THR,Employed,Early,< 6 months
+DRV-897E94EF,THR,Employed,Early,< 6 months
+DRV-EAAFD5FB,THR,Agency,Day,2-5 years
+DRV-AC145D77,THR,Employed,Late,2-5 years
+DRV-2DCA6E69,THR,Employed,Early,6-24 months
+DRV-D0F7D387,THR,Agency,Day,< 6 months
+DRV-56534838,THR,Employed,Early,5+ years
+DRV-5D8CA03D,THR,Employed,Day,5+ years
+DRV-EB87C031,THR,Employed,Night,6-24 months
+DRV-4CF384C6,THR,Employed,Early,6-24 months
+DRV-0B990832,THR,Employed,Day,< 6 months
+DRV-6B468A96,THR,Employed,Day,5+ years
+DRV-8DE095C5,THR,Employed,Early,2-5 years
+DRV-7FEDA2AA,THR,Agency,Day,< 6 months
+DRV-75114807,THR,Employed,Day,2-5 years
+DRV-4645065F,THR,Employed,Day,2-5 years
+DRV-D1166218,THR,Employed,Late,< 6 months
+DRV-6ED7754A,THR,Employed,Early,5+ years
+DRV-3789D65C,THR,Employed,Early,6-24 months
+DRV-4DF3334E,THR,Employed,Early,5+ years
+DRV-4A54D224,THR,Agency,Day,6-24 months
+DRV-E83FC257,THR,Employed,Early,6-24 months
+DRV-242EB4E5,THR,Employed,Late,5+ years
+DRV-CC92A0E7,THR,Employed,Night,2-5 years
+DRV-EFD43F81,THR,Agency,Late,6-24 months
+DRV-CB168E3A,THR,Agency,Night,< 6 months
+DRV-A689070F,THR,Employed,Early,5+ years
+DRV-F386AADE,THR,Agency,Day,2-5 years
+DRV-7154D4DD,THR,Employed,Day,< 6 months
+DRV-95ECC38D,THR,Employed,Night,6-24 months
+DRV-FBB8F9AE,THR,Employed,Late,5+ years
+DRV-45089E9B,THR,Agency,Night,6-24 months
+DRV-047D95E0,THR,Employed,Day,5+ years
+DRV-55718B01,THR,Agency,Early,< 6 months
+DRV-ABE6E265,THR,Employed,Early,2-5 years
+DRV-E955622A,THR,Employed,Late,< 6 months
+DRV-6D791E70,THR,Employed,Day,2-5 years
+DRV-702AB664,THR,Agency,Day,< 6 months
+DRV-1B75C5E0,THR,Agency,Early,6-24 months
+DRV-3789D258,THR,Employed,Early,2-5 years
+DRV-0B1C0D8B,THR,Agency,Late,< 6 months
+DRV-2ECFC3B9,THR,Employed,Night,6-24 months
+DRV-76D9D50D,THR,Employed,Night,5+ years
+DRV-A1C002FE,THR,Employed,Day,6-24 months
+DRV-366B4C56,THR,Employed,Day,6-24 months
+DRV-A1758A40,THR,Agency,Day,< 6 months
+DRV-5F586B39,THR,Employed,Night,2-5 years
+DRV-1738886C,THR,Agency,Day,< 6 months
+DRV-4C675ECF,THR,Employed,Day,2-5 years

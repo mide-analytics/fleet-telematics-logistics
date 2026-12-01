@@ -1,0 +1,501 @@
+rule_id,month_start,ratio_bucket,is_genuine,noise_source,candidates
+AFH,2024-11-01,0.5,0,Authorised night shift / early start,2
+AFH,2024-11-01,0.6,1,Genuine breach,1
+AFH,2024-11-01,0.65,1,Genuine breach,1
+AFH,2024-11-01,0.7,1,Genuine breach,1
+AFH,2024-11-01,0.75,0,Authorised night shift / early start,1
+AFH,2024-11-01,0.8,0,Authorised night shift / early start,1
+AFH,2024-11-01,0.8,1,Genuine breach,1
+AFH,2024-11-01,0.85,0,Authorised night shift / early start,2
+AFH,2024-11-01,0.85,1,Genuine breach,1
+AFH,2024-11-01,0.9,0,Authorised night shift / early start,1
+AFH,2024-11-01,0.95,1,Genuine breach,2
+AFH,2024-11-01,1.0,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.0,1,Genuine breach,2
+AFH,2024-11-01,1.1,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.15,1,Genuine breach,1
+AFH,2024-11-01,1.2,1,Genuine breach,1
+AFH,2024-11-01,1.3,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.3,1,Genuine breach,2
+AFH,2024-11-01,1.35,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.35,1,Genuine breach,2
+AFH,2024-11-01,1.4,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.4,1,Genuine breach,1
+AFH,2024-11-01,1.45,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.45,1,Genuine breach,2
+AFH,2024-11-01,1.5,1,Genuine breach,3
+AFH,2024-11-01,1.55,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.55,1,Genuine breach,1
+AFH,2024-11-01,1.6,1,Genuine breach,2
+AFH,2024-11-01,1.7,1,Genuine breach,2
+AFH,2024-11-01,1.75,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.75,1,Genuine breach,5
+AFH,2024-11-01,1.8,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.8,1,Genuine breach,2
+AFH,2024-11-01,1.85,1,Genuine breach,2
+AFH,2024-11-01,1.9,0,Authorised night shift / early start,1
+AFH,2024-11-01,1.9,1,Genuine breach,3
+AFH,2024-11-01,1.95,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.0,0,Authorised night shift / early start,2
+AFH,2024-11-01,2.0,1,Genuine breach,2
+AFH,2024-11-01,2.05,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.05,1,Genuine breach,4
+AFH,2024-11-01,2.1,1,Genuine breach,2
+AFH,2024-11-01,2.15,1,Genuine breach,2
+AFH,2024-11-01,2.2,1,Genuine breach,1
+AFH,2024-11-01,2.3,1,Genuine breach,2
+AFH,2024-11-01,2.35,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.35,1,Genuine breach,2
+AFH,2024-11-01,2.4,0,Authorised night shift / early start,2
+AFH,2024-11-01,2.4,1,Genuine breach,1
+AFH,2024-11-01,2.45,0,Authorised night shift / early start,2
+AFH,2024-11-01,2.5,1,Genuine breach,2
+AFH,2024-11-01,2.55,1,Genuine breach,2
+AFH,2024-11-01,2.6,1,Genuine breach,1
+AFH,2024-11-01,2.65,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.65,1,Genuine breach,1
+AFH,2024-11-01,2.7,1,Genuine breach,1
+AFH,2024-11-01,2.75,0,Authorised night shift / early start,2
+AFH,2024-11-01,2.8,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.8,1,Genuine breach,3
+AFH,2024-11-01,2.9,0,Authorised night shift / early start,1
+AFH,2024-11-01,2.9,1,Genuine breach,1
+AFH,2024-11-01,2.95,1,Genuine breach,1
+AFH,2024-11-01,3.0,0,Authorised night shift / early start,30
+AFH,2024-11-01,3.0,1,Genuine breach,34
+AFH,2024-12-01,0.5,0,Authorised night shift / early start,2
+AFH,2024-12-01,0.6,0,Authorised night shift / early start,1
+AFH,2024-12-01,0.6,1,Genuine breach,1
+AFH,2024-12-01,0.65,0,Authorised night shift / early start,2
+AFH,2024-12-01,0.65,1,Genuine breach,1
+AFH,2024-12-01,0.7,0,Authorised night shift / early start,1
+AFH,2024-12-01,0.7,1,Genuine breach,1
+AFH,2024-12-01,0.75,1,Genuine breach,2
+AFH,2024-12-01,0.8,1,Genuine breach,2
+AFH,2024-12-01,0.85,1,Genuine breach,2
+AFH,2024-12-01,0.95,0,Authorised night shift / early start,1
+AFH,2024-12-01,0.95,1,Genuine breach,2
+AFH,2024-12-01,1.0,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.0,1,Genuine breach,2
+AFH,2024-12-01,1.05,1,Genuine breach,2
+AFH,2024-12-01,1.1,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.1,1,Genuine breach,2
+AFH,2024-12-01,1.15,0,Authorised night shift / early start,2
+AFH,2024-12-01,1.2,0,Authorised night shift / early start,2
+AFH,2024-12-01,1.2,1,Genuine breach,1
+AFH,2024-12-01,1.25,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.25,1,Genuine breach,2
+AFH,2024-12-01,1.3,1,Genuine breach,4
+AFH,2024-12-01,1.35,1,Genuine breach,1
+AFH,2024-12-01,1.4,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.4,1,Genuine breach,2
+AFH,2024-12-01,1.45,0,Authorised night shift / early start,2
+AFH,2024-12-01,1.45,1,Genuine breach,2
+AFH,2024-12-01,1.5,1,Genuine breach,5
+AFH,2024-12-01,1.55,1,Genuine breach,1
+AFH,2024-12-01,1.6,1,Genuine breach,1
+AFH,2024-12-01,1.65,1,Genuine breach,3
+AFH,2024-12-01,1.7,0,Authorised night shift / early start,4
+AFH,2024-12-01,1.7,1,Genuine breach,1
+AFH,2024-12-01,1.75,1,Genuine breach,4
+AFH,2024-12-01,1.8,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.8,1,Genuine breach,2
+AFH,2024-12-01,1.85,1,Genuine breach,1
+AFH,2024-12-01,1.9,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.9,1,Genuine breach,1
+AFH,2024-12-01,1.95,0,Authorised night shift / early start,1
+AFH,2024-12-01,1.95,1,Genuine breach,1
+AFH,2024-12-01,2.0,0,Authorised night shift / early start,1
+AFH,2024-12-01,2.05,1,Genuine breach,2
+AFH,2024-12-01,2.1,0,Authorised night shift / early start,2
+AFH,2024-12-01,2.1,1,Genuine breach,3
+AFH,2024-12-01,2.15,1,Genuine breach,1
+AFH,2024-12-01,2.2,1,Genuine breach,4
+AFH,2024-12-01,2.25,1,Genuine breach,1
+AFH,2024-12-01,2.3,0,Authorised night shift / early start,1
+AFH,2024-12-01,2.35,1,Genuine breach,2
+AFH,2024-12-01,2.4,1,Genuine breach,1
+AFH,2024-12-01,2.45,1,Genuine breach,5
+AFH,2024-12-01,2.5,1,Genuine breach,1
+AFH,2024-12-01,2.55,1,Genuine breach,1
+AFH,2024-12-01,2.6,1,Genuine breach,1
+AFH,2024-12-01,2.65,0,Authorised night shift / early start,1
+AFH,2024-12-01,2.7,1,Genuine breach,1
+AFH,2024-12-01,2.75,1,Genuine breach,1
+AFH,2024-12-01,2.8,1,Genuine breach,4
+AFH,2024-12-01,2.9,0,Authorised night shift / early start,1
+AFH,2024-12-01,2.9,1,Genuine breach,4
+AFH,2024-12-01,2.95,0,Authorised night shift / early start,1
+AFH,2024-12-01,2.95,1,Genuine breach,1
+AFH,2024-12-01,3.0,0,Authorised night shift / early start,31
+AFH,2024-12-01,3.0,1,Genuine breach,60
+AFH,2025-01-01,0.55,0,Authorised night shift / early start,2
+AFH,2025-01-01,0.65,1,Genuine breach,1
+AFH,2025-01-01,0.7,0,Authorised night shift / early start,1
+AFH,2025-01-01,0.7,1,Genuine breach,2
+AFH,2025-01-01,0.75,1,Genuine breach,1
+AFH,2025-01-01,0.8,1,Genuine breach,1
+AFH,2025-01-01,0.85,0,Authorised night shift / early start,2
+AFH,2025-01-01,0.85,1,Genuine breach,2
+AFH,2025-01-01,0.9,1,Genuine breach,5
+AFH,2025-01-01,0.95,0,Authorised night shift / early start,1
+AFH,2025-01-01,0.95,1,Genuine breach,4
+AFH,2025-01-01,1.0,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.1,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.1,1,Genuine breach,1
+AFH,2025-01-01,1.15,1,Genuine breach,1
+AFH,2025-01-01,1.2,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.2,1,Genuine breach,5
+AFH,2025-01-01,1.25,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.25,1,Genuine breach,1
+AFH,2025-01-01,1.3,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.35,1,Genuine breach,3
+AFH,2025-01-01,1.45,1,Genuine breach,1
+AFH,2025-01-01,1.5,1,Genuine breach,1
+AFH,2025-01-01,1.55,1,Genuine breach,1
+AFH,2025-01-01,1.6,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.7,0,Authorised night shift / early start,1
+AFH,2025-01-01,1.7,1,Genuine breach,4
+AFH,2025-01-01,1.75,1,Genuine breach,3
+AFH,2025-01-01,1.8,1,Genuine breach,1
+AFH,2025-01-01,1.85,1,Genuine breach,5
+AFH,2025-01-01,2.0,1,Genuine breach,1
+AFH,2025-01-01,2.05,1,Genuine breach,1
+AFH,2025-01-01,2.1,1,Genuine breach,1
+AFH,2025-01-01,2.2,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.25,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.25,1,Genuine breach,1
+AFH,2025-01-01,2.3,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.35,0,Authorised night shift / early start,2
+AFH,2025-01-01,2.4,1,Genuine breach,1
+AFH,2025-01-01,2.5,1,Genuine breach,1
+AFH,2025-01-01,2.55,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.55,1,Genuine breach,2
+AFH,2025-01-01,2.6,1,Genuine breach,1
+AFH,2025-01-01,2.7,1,Genuine breach,1
+AFH,2025-01-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.8,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.8,1,Genuine breach,2
+AFH,2025-01-01,2.85,0,Authorised night shift / early start,1
+AFH,2025-01-01,2.9,1,Genuine breach,1
+AFH,2025-01-01,2.95,1,Genuine breach,1
+AFH,2025-01-01,3.0,0,Authorised night shift / early start,29
+AFH,2025-01-01,3.0,1,Genuine breach,34
+AFH,2025-02-01,0.5,0,Authorised night shift / early start,1
+AFH,2025-02-01,0.55,0,Authorised night shift / early start,1
+AFH,2025-02-01,0.6,1,Genuine breach,1
+AFH,2025-02-01,0.65,0,Authorised night shift / early start,1
+AFH,2025-02-01,0.65,1,Genuine breach,4
+AFH,2025-02-01,0.7,1,Genuine breach,1
+AFH,2025-02-01,0.75,1,Genuine breach,1
+AFH,2025-02-01,0.8,1,Genuine breach,2
+AFH,2025-02-01,0.85,0,Authorised night shift / early start,2
+AFH,2025-02-01,0.9,1,Genuine breach,6
+AFH,2025-02-01,1.0,1,Genuine breach,2
+AFH,2025-02-01,1.05,0,Authorised night shift / early start,1
+AFH,2025-02-01,1.1,1,Genuine breach,4
+AFH,2025-02-01,1.2,0,Authorised night shift / early start,1
+AFH,2025-02-01,1.2,1,Genuine breach,1
+AFH,2025-02-01,1.25,1,Genuine breach,1
+AFH,2025-02-01,1.3,1,Genuine breach,4
+AFH,2025-02-01,1.35,0,Authorised night shift / early start,1
+AFH,2025-02-01,1.4,1,Genuine breach,5
+AFH,2025-02-01,1.45,1,Genuine breach,2
+AFH,2025-02-01,1.5,1,Genuine breach,5
+AFH,2025-02-01,1.55,1,Genuine breach,3
+AFH,2025-02-01,1.6,1,Genuine breach,3
+AFH,2025-02-01,1.65,1,Genuine breach,1
+AFH,2025-02-01,1.7,1,Genuine breach,2
+AFH,2025-02-01,1.8,0,Authorised night shift / early start,2
+AFH,2025-02-01,1.8,1,Genuine breach,3
+AFH,2025-02-01,1.9,1,Genuine breach,3
+AFH,2025-02-01,1.95,1,Genuine breach,2
+AFH,2025-02-01,2.05,0,Authorised night shift / early start,3
+AFH,2025-02-01,2.05,1,Genuine breach,3
+AFH,2025-02-01,2.1,1,Genuine breach,1
+AFH,2025-02-01,2.15,0,Authorised night shift / early start,2
+AFH,2025-02-01,2.15,1,Genuine breach,2
+AFH,2025-02-01,2.2,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.25,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.25,1,Genuine breach,1
+AFH,2025-02-01,2.3,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.45,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.5,1,Genuine breach,2
+AFH,2025-02-01,2.55,1,Genuine breach,2
+AFH,2025-02-01,2.65,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.8,0,Authorised night shift / early start,1
+AFH,2025-02-01,2.8,1,Genuine breach,1
+AFH,2025-02-01,2.85,1,Genuine breach,1
+AFH,2025-02-01,2.9,1,Genuine breach,1
+AFH,2025-02-01,3.0,0,Authorised night shift / early start,25
+AFH,2025-02-01,3.0,1,Genuine breach,41
+AFH,2025-03-01,0.5,0,Authorised night shift / early start,2
+AFH,2025-03-01,0.6,0,Authorised night shift / early start,1
+AFH,2025-03-01,0.65,1,Genuine breach,1
+AFH,2025-03-01,0.75,0,Authorised night shift / early start,1
+AFH,2025-03-01,0.75,1,Genuine breach,1
+AFH,2025-03-01,0.8,1,Genuine breach,1
+AFH,2025-03-01,0.85,0,Authorised night shift / early start,1
+AFH,2025-03-01,0.85,1,Genuine breach,1
+AFH,2025-03-01,0.9,0,Authorised night shift / early start,1
+AFH,2025-03-01,0.9,1,Genuine breach,3
+AFH,2025-03-01,0.95,0,Authorised night shift / early start,1
+AFH,2025-03-01,0.95,1,Genuine breach,1
+AFH,2025-03-01,1.0,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.05,1,Genuine breach,1
+AFH,2025-03-01,1.1,1,Genuine breach,1
+AFH,2025-03-01,1.15,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.2,1,Genuine breach,1
+AFH,2025-03-01,1.25,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.25,1,Genuine breach,4
+AFH,2025-03-01,1.3,0,Authorised night shift / early start,2
+AFH,2025-03-01,1.35,1,Genuine breach,1
+AFH,2025-03-01,1.4,1,Genuine breach,2
+AFH,2025-03-01,1.45,1,Genuine breach,1
+AFH,2025-03-01,1.5,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.5,1,Genuine breach,1
+AFH,2025-03-01,1.55,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.55,1,Genuine breach,1
+AFH,2025-03-01,1.6,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.6,1,Genuine breach,3
+AFH,2025-03-01,1.65,1,Genuine breach,2
+AFH,2025-03-01,1.7,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.7,1,Genuine breach,3
+AFH,2025-03-01,1.75,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.75,1,Genuine breach,3
+AFH,2025-03-01,1.8,1,Genuine breach,2
+AFH,2025-03-01,1.85,0,Authorised night shift / early start,1
+AFH,2025-03-01,1.85,1,Genuine breach,4
+AFH,2025-03-01,1.9,1,Genuine breach,3
+AFH,2025-03-01,2.0,1,Genuine breach,1
+AFH,2025-03-01,2.05,1,Genuine breach,2
+AFH,2025-03-01,2.1,1,Genuine breach,2
+AFH,2025-03-01,2.25,0,Authorised night shift / early start,2
+AFH,2025-03-01,2.3,0,Authorised night shift / early start,1
+AFH,2025-03-01,2.3,1,Genuine breach,1
+AFH,2025-03-01,2.35,1,Genuine breach,1
+AFH,2025-03-01,2.4,0,Authorised night shift / early start,1
+AFH,2025-03-01,2.4,1,Genuine breach,2
+AFH,2025-03-01,2.45,1,Genuine breach,1
+AFH,2025-03-01,2.5,0,Authorised night shift / early start,2
+AFH,2025-03-01,2.5,1,Genuine breach,4
+AFH,2025-03-01,2.7,1,Genuine breach,2
+AFH,2025-03-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-03-01,2.8,1,Genuine breach,1
+AFH,2025-03-01,2.85,0,Authorised night shift / early start,1
+AFH,2025-03-01,2.95,1,Genuine breach,2
+AFH,2025-03-01,3.0,0,Authorised night shift / early start,19
+AFH,2025-03-01,3.0,1,Genuine breach,51
+AFH,2025-04-01,0.7,0,Authorised night shift / early start,1
+AFH,2025-04-01,0.7,1,Genuine breach,1
+AFH,2025-04-01,0.75,1,Genuine breach,2
+AFH,2025-04-01,0.8,0,Authorised night shift / early start,1
+AFH,2025-04-01,0.8,1,Genuine breach,3
+AFH,2025-04-01,0.85,0,Authorised night shift / early start,1
+AFH,2025-04-01,0.9,1,Genuine breach,1
+AFH,2025-04-01,0.95,1,Genuine breach,1
+AFH,2025-04-01,1.0,1,Genuine breach,5
+AFH,2025-04-01,1.05,1,Genuine breach,2
+AFH,2025-04-01,1.1,1,Genuine breach,1
+AFH,2025-04-01,1.2,1,Genuine breach,3
+AFH,2025-04-01,1.25,0,Authorised night shift / early start,1
+AFH,2025-04-01,1.25,1,Genuine breach,1
+AFH,2025-04-01,1.3,1,Genuine breach,1
+AFH,2025-04-01,1.35,1,Genuine breach,1
+AFH,2025-04-01,1.4,1,Genuine breach,2
+AFH,2025-04-01,1.45,1,Genuine breach,1
+AFH,2025-04-01,1.5,1,Genuine breach,3
+AFH,2025-04-01,1.55,1,Genuine breach,1
+AFH,2025-04-01,1.6,1,Genuine breach,1
+AFH,2025-04-01,1.65,0,Authorised night shift / early start,1
+AFH,2025-04-01,1.65,1,Genuine breach,1
+AFH,2025-04-01,1.7,1,Genuine breach,1
+AFH,2025-04-01,1.8,1,Genuine breach,2
+AFH,2025-04-01,1.85,1,Genuine breach,2
+AFH,2025-04-01,2.0,1,Genuine breach,2
+AFH,2025-04-01,2.05,1,Genuine breach,1
+AFH,2025-04-01,2.1,1,Genuine breach,2
+AFH,2025-04-01,2.2,1,Genuine breach,1
+AFH,2025-04-01,2.3,0,Authorised night shift / early start,1
+AFH,2025-04-01,2.3,1,Genuine breach,1
+AFH,2025-04-01,2.35,0,Authorised night shift / early start,1
+AFH,2025-04-01,2.35,1,Genuine breach,1
+AFH,2025-04-01,2.4,1,Genuine breach,2
+AFH,2025-04-01,2.45,1,Genuine breach,3
+AFH,2025-04-01,2.6,1,Genuine breach,3
+AFH,2025-04-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-04-01,2.9,0,Authorised night shift / early start,1
+AFH,2025-04-01,2.9,1,Genuine breach,1
+AFH,2025-04-01,2.95,1,Genuine breach,1
+AFH,2025-04-01,3.0,0,Authorised night shift / early start,23
+AFH,2025-04-01,3.0,1,Genuine breach,28
+AFH,2025-05-01,0.75,1,Genuine breach,2
+AFH,2025-05-01,0.8,0,Authorised night shift / early start,1
+AFH,2025-05-01,0.8,1,Genuine breach,3
+AFH,2025-05-01,0.85,1,Genuine breach,1
+AFH,2025-05-01,0.9,1,Genuine breach,3
+AFH,2025-05-01,0.95,1,Genuine breach,3
+AFH,2025-05-01,1.0,1,Genuine breach,1
+AFH,2025-05-01,1.05,1,Genuine breach,4
+AFH,2025-05-01,1.1,0,Authorised night shift / early start,1
+AFH,2025-05-01,1.1,1,Genuine breach,1
+AFH,2025-05-01,1.15,1,Genuine breach,1
+AFH,2025-05-01,1.2,1,Genuine breach,1
+AFH,2025-05-01,1.25,0,Authorised night shift / early start,1
+AFH,2025-05-01,1.25,1,Genuine breach,2
+AFH,2025-05-01,1.3,1,Genuine breach,1
+AFH,2025-05-01,1.35,1,Genuine breach,4
+AFH,2025-05-01,1.4,1,Genuine breach,1
+AFH,2025-05-01,1.45,1,Genuine breach,1
+AFH,2025-05-01,1.5,1,Genuine breach,3
+AFH,2025-05-01,1.55,1,Genuine breach,4
+AFH,2025-05-01,1.6,1,Genuine breach,1
+AFH,2025-05-01,1.65,1,Genuine breach,2
+AFH,2025-05-01,1.8,1,Genuine breach,3
+AFH,2025-05-01,1.85,1,Genuine breach,2
+AFH,2025-05-01,1.95,1,Genuine breach,1
+AFH,2025-05-01,2.0,0,Authorised night shift / early start,1
+AFH,2025-05-01,2.05,0,Authorised night shift / early start,1
+AFH,2025-05-01,2.05,1,Genuine breach,3
+AFH,2025-05-01,2.1,1,Genuine breach,2
+AFH,2025-05-01,2.15,1,Genuine breach,3
+AFH,2025-05-01,2.25,1,Genuine breach,1
+AFH,2025-05-01,2.3,1,Genuine breach,2
+AFH,2025-05-01,2.4,1,Genuine breach,2
+AFH,2025-05-01,2.45,1,Genuine breach,1
+AFH,2025-05-01,2.55,1,Genuine breach,3
+AFH,2025-05-01,2.6,0,Authorised night shift / early start,2
+AFH,2025-05-01,2.65,0,Authorised night shift / early start,1
+AFH,2025-05-01,2.65,1,Genuine breach,1
+AFH,2025-05-01,2.7,0,Authorised night shift / early start,1
+AFH,2025-05-01,2.75,1,Genuine breach,1
+AFH,2025-05-01,2.8,1,Genuine breach,2
+AFH,2025-05-01,2.95,1,Genuine breach,1
+AFH,2025-05-01,3.0,0,Authorised night shift / early start,11
+AFH,2025-05-01,3.0,1,Genuine breach,46
+AFH,2025-06-01,0.5,0,Authorised night shift / early start,1
+AFH,2025-06-01,0.6,0,Authorised night shift / early start,1
+AFH,2025-06-01,0.65,0,Authorised night shift / early start,2
+AFH,2025-06-01,0.65,1,Genuine breach,1
+AFH,2025-06-01,0.7,0,Authorised night shift / early start,2
+AFH,2025-06-01,0.7,1,Genuine breach,2
+AFH,2025-06-01,0.75,0,Authorised night shift / early start,3
+AFH,2025-06-01,0.75,1,Genuine breach,1
+AFH,2025-06-01,0.85,1,Genuine breach,1
+AFH,2025-06-01,0.9,1,Genuine breach,1
+AFH,2025-06-01,1.0,0,Authorised night shift / early start,3
+AFH,2025-06-01,1.0,1,Genuine breach,3
+AFH,2025-06-01,1.05,0,Authorised night shift / early start,1
+AFH,2025-06-01,1.1,1,Genuine breach,1
+AFH,2025-06-01,1.15,1,Genuine breach,3
+AFH,2025-06-01,1.2,0,Authorised night shift / early start,2
+AFH,2025-06-01,1.25,1,Genuine breach,1
+AFH,2025-06-01,1.3,1,Genuine breach,1
+AFH,2025-06-01,1.4,1,Genuine breach,1
+AFH,2025-06-01,1.45,1,Genuine breach,2
+AFH,2025-06-01,1.5,0,Authorised night shift / early start,2
+AFH,2025-06-01,1.5,1,Genuine breach,1
+AFH,2025-06-01,1.55,1,Genuine breach,3
+AFH,2025-06-01,1.6,1,Genuine breach,4
+AFH,2025-06-01,1.65,0,Authorised night shift / early start,1
+AFH,2025-06-01,1.65,1,Genuine breach,3
+AFH,2025-06-01,1.7,1,Genuine breach,1
+AFH,2025-06-01,1.8,1,Genuine breach,1
+AFH,2025-06-01,1.85,1,Genuine breach,2
+AFH,2025-06-01,1.9,1,Genuine breach,1
+AFH,2025-06-01,2.0,1,Genuine breach,1
+AFH,2025-06-01,2.1,1,Genuine breach,1
+AFH,2025-06-01,2.15,1,Genuine breach,1
+AFH,2025-06-01,2.2,1,Genuine breach,2
+AFH,2025-06-01,2.3,1,Genuine breach,1
+AFH,2025-06-01,2.4,1,Genuine breach,4
+AFH,2025-06-01,2.45,1,Genuine breach,1
+AFH,2025-06-01,2.5,1,Genuine breach,5
+AFH,2025-06-01,2.55,1,Genuine breach,2
+AFH,2025-06-01,2.6,0,Authorised night shift / early start,1
+AFH,2025-06-01,2.6,1,Genuine breach,2
+AFH,2025-06-01,2.65,1,Genuine breach,2
+AFH,2025-06-01,2.7,1,Genuine breach,1
+AFH,2025-06-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-06-01,2.85,0,Authorised night shift / early start,1
+AFH,2025-06-01,2.85,1,Genuine breach,2
+AFH,2025-06-01,2.95,0,Authorised night shift / early start,1
+AFH,2025-06-01,2.95,1,Genuine breach,1
+AFH,2025-06-01,3.0,0,Authorised night shift / early start,18
+AFH,2025-06-01,3.0,1,Genuine breach,43
+AFH,2025-07-01,0.5,0,Authorised night shift / early start,1
+AFH,2025-07-01,0.55,0,Authorised night shift / early start,1
+AFH,2025-07-01,0.6,0,Authorised night shift / early start,1
+AFH,2025-07-01,0.65,0,Authorised night shift / early start,2
+AFH,2025-07-01,0.7,0,Authorised night shift / early start,2
+AFH,2025-07-01,0.7,1,Genuine breach,1
+AFH,2025-07-01,0.75,0,Authorised night shift / early start,1
+AFH,2025-07-01,0.75,1,Genuine breach,2
+AFH,2025-07-01,0.95,0,Authorised night shift / early start,2
+AFH,2025-07-01,0.95,1,Genuine breach,3
+AFH,2025-07-01,1.0,1,Genuine breach,2
+AFH,2025-07-01,1.05,0,Authorised night shift / early start,2
+AFH,2025-07-01,1.05,1,Genuine breach,1
+AFH,2025-07-01,1.1,1,Genuine breach,3
+AFH,2025-07-01,1.15,0,Authorised night shift / early start,1
+AFH,2025-07-01,1.15,1,Genuine breach,1
+AFH,2025-07-01,1.2,1,Genuine breach,1
+AFH,2025-07-01,1.25,0,Authorised night shift / early start,1
+AFH,2025-07-01,1.3,0,Authorised night shift / early start,2
+AFH,2025-07-01,1.35,1,Genuine breach,5
+AFH,2025-07-01,1.4,1,Genuine breach,1
+AFH,2025-07-01,1.5,0,Authorised night shift / early start,1
+AFH,2025-07-01,1.5,1,Genuine breach,1
+AFH,2025-07-01,1.6,0,Authorised night shift / early start,2
+AFH,2025-07-01,1.6,1,Genuine breach,2
+AFH,2025-07-01,1.65,0,Authorised night shift / early start,1
+AFH,2025-07-01,1.65,1,Genuine breach,2
+AFH,2025-07-01,1.7,1,Genuine breach,1
+AFH,2025-07-01,1.75,1,Genuine breach,4
+AFH,2025-07-01,1.8,0,Authorised night shift / early start,2
+AFH,2025-07-01,1.85,0,Authorised night shift / early start,1
+AFH,2025-07-01,1.85,1,Genuine breach,1
+AFH,2025-07-01,1.9,1,Genuine breach,3
+AFH,2025-07-01,2.0,0,Authorised night shift / early start,1
+AFH,2025-07-01,2.0,1,Genuine breach,5
+AFH,2025-07-01,2.05,0,Authorised night shift / early start,2
+AFH,2025-07-01,2.05,1,Genuine breach,2
+AFH,2025-07-01,2.1,0,Authorised night shift / early start,1
+AFH,2025-07-01,2.1,1,Genuine breach,1
+AFH,2025-07-01,2.25,0,Authorised night shift / early start,1
+AFH,2025-07-01,2.25,1,Genuine breach,4
+AFH,2025-07-01,2.3,1,Genuine breach,4
+AFH,2025-07-01,2.4,1,Genuine breach,1
+AFH,2025-07-01,2.45,1,Genuine breach,1
+AFH,2025-07-01,2.5,1,Genuine breach,2
+AFH,2025-07-01,2.6,1,Genuine breach,2
+AFH,2025-07-01,2.65,1,Genuine breach,2
+AFH,2025-07-01,2.7,1,Genuine breach,3
+AFH,2025-07-01,2.75,0,Authorised night shift / early start,1
+AFH,2025-07-01,2.8,0,Authorised night shift / early start,1
+AFH,2025-07-01,2.85,1,Genuine breach,1
+AFH,2025-07-01,2.95,1,Genuine breach,2
+AFH,2025-07-01,3.0,0,Authorised night shift / early start,24
+AFH,2025-07-01,3.0,1,Genuine breach,41
+AFH,2025-08-01,0.55,0,Authorised night shift / early start,1
+AFH,2025-08-01,0.6,0,Authorised night shift / early start,1
+AFH,2025-08-01,0.7,1,Genuine breach,2
+AFH,2025-08-01,0.75,0,Authorised night shift / early start,2
+AFH,2025-08-01,0.75,1,Genuine breach,1
+AFH,2025-08-01,0.8,0,Authorised night shift / early start,2
+AFH,2025-08-01,0.8,1,Genuine breach,1
+AFH,2025-08-01,0.9,0,Authorised night shift / early start,1
+AFH,2025-08-01,0.9,1,Genuine breach,2
+AFH,2025-08-01,0.95,1,Genuine breach,1
+AFH,2025-08-01,1.0,0,Authorised night shift / early start,1
+AFH,2025-08-01,1.0,1,Genuine breach,2
+AFH,2025-08-01,1.05,1,Genuine breach,4
+AFH,2025-08-01,1.1,0,Authorised night shift / early start,1
+AFH,2025-08-01,1.1,1,Genuine breach,1
+AFH,2025-08-01,1.15,0,Authorised night shift / early start,1
+AFH,2025-08-01,1.15,1,Genuine breach,4
+AFH,2025-08-01,1.2,1,Genuine breach,6
+AFH,2025-08-01,1.25,1,Genuine breach,3
+AFH,2025-08-01,1.3,1,Genuine breach,3
+AFH,2025-08-01,1.35,0,Authorised night shift / early start,2

@@ -1,0 +1,501 @@
+vehicle_id,device_serial,depot_id,vehicle_class,make_model,powertrain,model_year,has_tail_lift,refrigerated,in_service_date,out_of_service_date,firmware_at_start,firmware_current,firmware_upgraded_on,class_group,status,class_order
+VLT-0001,G967AE729C,DIR,7.5t rigid,Volvo FL,Diesel,2024,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0002,G9CEA099A8,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0003,G9F77648E5,HAY,Small van,Ford Transit Connect,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0004,G98ED7DFCF,MAN,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0005,G99DEE81E1,HAY,Large van (3.5t),Renault Master,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0006,G975706EAF,DIR,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-05,LCV,Active,1
+VLT-0007,G927A7F1BB,GLA,Small van,Citroen Berlingo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0008,G9E62772DA,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0009,G97EDE5738,NBY,Small van,Vauxhall Combo Cargo,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0010,G9DE038904,HAY,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0011,G9A854761E,GLA,Large van (3.5t),Renault Master,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0012,G91C082F75,LDS,Small van,Vauxhall Combo Cargo,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0013,G956CB4228,DIR,18t rigid,Volvo FE,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0014,G9DABA5F7E,DON,18t rigid,Scania P280,Diesel,2023,True,False,2024-11-01,2025-06-23,43.1,43.1,,HGV,Decommissioned,5
+VLT-0015,G905D471FA,HAY,7.5t rigid,Isuzu Forward N75,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0016,G987233FA9,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0017,G9E2E1B1CD,BHM,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0018,G9337AD2B0,BHM,Large van (3.5t),Renault Master,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0019,G9E31BBE8B,CDF,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0020,G92E88EF1A,SOU,44t artic tractor,Volvo FH 460,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0021,G91D8D420A,BHM,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0022,G96727EFA2,CDF,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0023,G99F61662B,HAY,Small van,Vauxhall Combo Cargo,Diesel,2025,False,False,2024-11-01,,41.2,43.1,2026-05-27,LCV,Active,1
+VLT-0024,G9E7BA70D0,THR,7.5t rigid,Volvo FL,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0025,G9E67286AB,LDS,Electric van,Vauxhall Vivaro Electric,Electric,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0026,G9D2B1E949,DIR,44t artic tractor,DAF XF 480,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0027,G914D2CE04,LDS,Electric van,Ford E-Transit,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0028,G9A8455842,AVM,Small van,Ford Transit Connect,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-06-16,LCV,Active,1
+VLT-0029,G9853DB7F4,NBY,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0030,G96F4097D1,THR,Electric van,Mercedes-Benz eSprinter,Electric,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0031,G94E5E1BDF,LDS,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0032,G9E63A8B2E,DIR,Small van,Vauxhall Combo Cargo,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0033,G9A3E44752,LDS,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-05-26,LCV,Active,2
+VLT-0034,G9F29110A8,BHM,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0035,G9F7248839,MAN,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0036,G956AB86BB,SOU,18t rigid,Volvo FE,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0037,G92CC19314,CDF,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0038,G96E36C84D,LDS,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0039,G93F957C79,NBY,Electric van,Ford E-Transit,Electric,2024,False,False,2024-11-01,,41.2,43.1,2026-05-31,LCV,Active,3
+VLT-0040,G9753871D1,LDS,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0041,G996D33860,BHM,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-06-06,LCV,Active,2
+VLT-0042,G918C4B53D,MAN,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0043,G96FB6EB56,MAN,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0044,G96D39B186,NBY,Small van,Ford Transit Connect,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0045,G9DF348474,MAN,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0046,G95CBDDD69,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0047,G9EA34AF16,LDS,Electric van,Vauxhall Vivaro Electric,Electric,2023,False,False,2024-11-01,,41.2,43.1,2026-06-04,LCV,Active,3
+VLT-0048,G902469F94,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0049,G928D4E4B1,MAN,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-17,LCV,Active,2
+VLT-0050,G95CF99131,CDF,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0051,G9144EA154,MAN,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0052,G93A79B38E,NBY,Large van (3.5t),Renault Master,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0053,G9C55A70AC,HAY,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0054,G9BA1D0A6B,HAY,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0055,G996207802,AVM,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0056,G93CBA62C6,MAN,Small van,Citroen Berlingo,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0057,G9983D4FCD,CDF,7.5t rigid,DAF LF 180,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0058,G9FE05DBDC,HAY,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0059,G95D8B546C,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0060,G95BF34967,SOU,Small van,Vauxhall Combo Cargo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0061,G90DFC5D58,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0062,G93215B3FB,AVM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0063,G9FA57E127,DIR,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0064,G95444B0E3,THR,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0065,G905C715BB,NBY,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-10,LCV,Active,1
+VLT-0066,G9772D05AA,HAY,Large van (3.5t),Renault Master,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0067,G92E8A610B,THR,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,2025-07-05,43.1,43.1,,LCV,Decommissioned,1
+VLT-0068,G9FF63724E,DON,Large van (3.5t),Ford Transit 350,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0069,G9F570F290,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0070,G93B6C00D0,THR,44t artic tractor,Scania R450,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0071,G9326078DD,DON,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0072,G9E26060C1,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2026-03-11,,43.1,43.1,,LCV,Active,2
+VLT-0073,G9E3006E17,MAN,Small van,Ford Transit Connect,Diesel,2022,False,False,2025-06-23,,43.1,43.1,,LCV,Active,1
+VLT-0074,G920C1A4C8,LDS,7.5t rigid,Isuzu Forward N75,Diesel,2019,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0075,G910E10F9A,AVM,Small van,Citroen Berlingo,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0076,G9A1931C20,DON,Large van (3.5t),Ford Transit 350,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0077,G9D31CDEBA,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0078,G97E2D17B0,NBY,7.5t rigid,Isuzu Forward N75,Diesel,2023,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0079,G9F90531D9,DIR,7.5t rigid,DAF LF 180,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0080,G9900F710C,SOU,44t artic tractor,Scania R450,Diesel,2021,False,False,2025-06-28,,41.2,43.1,2026-06-03,HGV,Active,6
+VLT-0081,G9435DF543,MAN,Small van,Vauxhall Combo Cargo,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0082,G9C5D276B2,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2025-12-22,,43.1,43.1,,LCV,Active,2
+VLT-0083,G938A7E7AD,AVM,Electric van,Mercedes-Benz eSprinter,Electric,2024,False,False,2026-08-15,,43.1,43.1,,LCV,Active,3
+VLT-0084,G938140F34,CDF,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2026-04-02,,43.1,43.1,,LCV,Active,2
+VLT-0085,G98CE2359A,HAY,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0086,G99C828614,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-20,LCV,Active,2
+VLT-0087,G99BADE080,DON,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0088,G9E713CB8B,CDF,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-09,LCV,Active,2
+VLT-0089,G97E51B45A,AVM,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0090,G9FEF0BAD9,MAN,7.5t rigid,DAF LF 180,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0091,G991B3CDDE,LDS,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0092,G96CBAEF67,NBY,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0093,G960313BB6,AVM,18t rigid,Scania P280,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0094,G9D67F6FC0,NBY,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-06-02,LCV,Active,2
+VLT-0095,G943C89D78,DIR,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,2026-10-30,43.1,43.1,,LCV,Decommissioned,2
+VLT-0096,G9D9B6D438,AVM,18t rigid,DAF CF 18t,Diesel,2019,False,False,2024-11-01,,41.2,43.1,2026-07-08,HGV,Active,5
+VLT-0097,G9BDAED151,LDS,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-07-01,LCV,Active,2
+VLT-0098,G9E257B0B8,NBY,Small van,Ford Transit Connect,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0099,G9564A09A9,THR,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0100,G9EE6F82BD,NBY,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0101,G97D390386,LDS,Large van (3.5t),Renault Master,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0102,G9D647860B,AVM,7.5t rigid,Isuzu Forward N75,Diesel,2022,False,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0103,G96533A866,DON,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2025-02-28,2025-07-04,43.1,43.1,,LCV,Decommissioned,2
+VLT-0104,G9BC93B706,SOU,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-06-25,LCV,Active,2
+VLT-0105,G996B9C19B,THR,7.5t rigid,Isuzu Forward N75,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0106,G920E80730,NBY,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-07-04,LCV,Active,2
+VLT-0107,G9C29AA804,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0108,G9017FD629,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-12,LCV,Active,2
+VLT-0109,G9670CF5AC,DIR,Electric van,Ford E-Transit,Electric,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0110,G90FDF1E31,MAN,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-05-30,LCV,Active,2
+VLT-0111,G920AD1F24,MAN,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-22,LCV,Active,2
+VLT-0112,G945BCE4A7,LDS,7.5t rigid,DAF LF 180,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0113,G94960B53D,MAN,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0114,G9DDB6CFFD,HAY,18t rigid,Scania P280,Diesel,2023,True,False,2026-07-24,,43.1,43.1,,HGV,Active,5
+VLT-0115,G9FFC825C2,AVM,Small van,Ford Transit Connect,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0116,G943C642FE,AVM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-30,LCV,Active,2
+VLT-0117,G9CBFB019D,DON,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2026-04-09,,43.1,43.1,,LCV,Active,1
+VLT-0118,G96815ED30,DON,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0119,G98E0A143D,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0120,G9290397DD,AVM,18t rigid,Scania P280,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0121,G9E6B8DEE1,LDS,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0122,G9EA0159BB,DON,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0123,G9A66BC7AF,DIR,18t rigid,DAF CF 18t,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0124,G9227EDF7C,MAN,44t artic tractor,DAF XF 480,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0125,G96E9F04A3,GLA,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-05-21,LCV,Active,2
+VLT-0126,G9731CE49D,HAY,Small van,Citroen Berlingo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0127,G943585D4A,BHM,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0128,G9AAC841C4,GLA,18t rigid,Volvo FE,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-07-02,HGV,Active,5
+VLT-0129,G9648F26C4,SOU,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,41.2,,LCV,Active,2
+VLT-0130,G97AECE800,NBY,7.5t rigid,Isuzu Forward N75,Diesel,2024,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0131,G9916E8E48,AVM,Large van (3.5t),Ford Transit 350,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0132,G9F6D8F305,NBY,7.5t rigid,DAF LF 180,Diesel,2024,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0133,G93D642D8C,GLA,7.5t rigid,Volvo FL,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0134,G90A903E8D,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0135,G9040E5827,MAN,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0136,G9B6E7246A,SOU,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0137,G9002AABDD,AVM,7.5t rigid,Isuzu Forward N75,Diesel,2020,False,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0138,G97F970465,MAN,44t artic tractor,Volvo FH 460,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0139,G92911A811,NBY,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0140,G911716448,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0141,G97021A001,THR,7.5t rigid,Volvo FL,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0142,G990D382DB,LDS,7.5t rigid,Isuzu Forward N75,Diesel,2020,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0143,G9BA81A409,DON,Large van (3.5t),Ford Transit 350,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0144,G9B48F48A8,DIR,Small van,Ford Transit Connect,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0145,G911530C9E,CDF,Small van,Ford Transit Connect,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0146,G9D411D447,NBY,7.5t rigid,Isuzu Forward N75,Diesel,2022,True,False,2024-11-01,,41.2,43.1,2026-06-15,HGV,Active,4
+VLT-0147,G9967C6F41,HAY,Large van (3.5t),Ford Transit 350,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0148,G9DCD9CD14,DIR,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0149,G9651B26BD,DON,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2025-08-19,,43.1,43.1,,LCV,Active,2
+VLT-0150,G92E314BB0,THR,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0151,G91F367C25,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0152,G9FE87DC0F,THR,7.5t rigid,DAF LF 180,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0153,G9F1D5E2EB,THR,44t artic tractor,Volvo FH 460,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0154,G9C25BE5F3,GLA,Electric van,Mercedes-Benz eSprinter,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0155,G9EFFB414D,CDF,Small van,Vauxhall Combo Cargo,Diesel,2022,False,False,2025-11-16,,41.2,43.1,2026-06-17,LCV,Active,1
+VLT-0156,G9075CA6C6,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0157,G9599354DA,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0158,G9BB2B3F1C,DON,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0159,G95DD30E75,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0160,G9BC0985C8,BHM,Small van,Citroen Berlingo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0161,G98BC3A9A0,BHM,Electric van,Vauxhall Vivaro Electric,Electric,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0162,G9A76C28E6,BHM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-28,LCV,Active,2
+VLT-0163,G9AE5791BC,DIR,44t artic tractor,Volvo FH 460,Diesel,2021,False,False,2024-11-01,,41.2,41.2,,HGV,Active,6
+VLT-0164,G96AE334D9,HAY,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0165,G9B4685C0B,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0166,G926404C51,NBY,7.5t rigid,DAF LF 180,Diesel,2023,True,True,2024-11-01,,41.2,43.1,2026-06-13,HGV,Active,4
+VLT-0167,G94079F8C6,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0168,G9BBCED2FF,LDS,Electric van,Ford E-Transit,Electric,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0169,G96A7152A5,DON,18t rigid,Volvo FE,Diesel,2022,True,False,2024-11-01,2026-06-25,43.1,43.1,,HGV,Decommissioned,5
+VLT-0170,G96BB3F7FE,HAY,7.5t rigid,Isuzu Forward N75,Diesel,2023,True,False,2024-11-01,,41.2,43.1,2026-06-07,HGV,Active,4
+VLT-0171,G92A5B32F6,GLA,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0172,G969A46FB5,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0173,G93BD2B644,THR,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0174,G9A4F632B9,THR,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0175,G9AD8E078D,HAY,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0176,G9724871FD,HAY,7.5t rigid,Volvo FL,Diesel,2020,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0177,G95939EEF7,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0178,G9969102CC,MAN,Large van (3.5t),Renault Master,Diesel,2019,False,False,2024-12-26,,41.2,43.1,2026-06-21,LCV,Active,2
+VLT-0179,G9E94A7071,DIR,Small van,Vauxhall Combo Cargo,Diesel,2022,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0180,G96A97506B,CDF,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0181,G97DB27877,DON,18t rigid,DAF CF 18t,Diesel,2020,True,False,2024-11-01,,41.2,43.1,2026-06-13,HGV,Active,5
+VLT-0182,G93365E513,MAN,Large van (3.5t),Renault Master,Diesel,2021,True,False,2024-11-01,,41.2,43.1,2026-07-02,LCV,Active,2
+VLT-0183,G9EBF07A9A,THR,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0184,G99F1EAEB0,BHM,Electric van,Vauxhall Vivaro Electric,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0185,G92D866CF0,BHM,44t artic tractor,DAF XF 480,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-25,HGV,Active,6
+VLT-0186,G932E8F718,AVM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0187,G9645BA6CC,GLA,7.5t rigid,DAF LF 180,Diesel,2021,True,False,2025-10-15,,43.1,43.1,,HGV,Active,4
+VLT-0188,G9BCA218E6,GLA,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0189,G925354B83,NBY,Electric van,Ford E-Transit,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0190,G956974FB2,GLA,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0191,G9E4F001C0,BHM,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-05-23,LCV,Active,2
+VLT-0192,G92315FCBC,DON,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0193,G9B1CE960C,CDF,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0194,G93CD01F43,AVM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0195,G99FFCF67F,DON,Small van,Ford Transit Connect,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0196,G94C3E1B3A,HAY,Small van,Vauxhall Combo Cargo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0197,G907A938A1,DON,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0198,G95EFB4CA9,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,2026-09-30,43.1,43.1,,LCV,Decommissioned,2
+VLT-0199,G9BFBCE35D,CDF,Small van,Citroen Berlingo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0200,G93BDB50A7,NBY,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0201,G9F308CD8A,MAN,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0202,G94A7968C4,DIR,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-05-25,LCV,Active,1
+VLT-0203,G9FD58AF84,AVM,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0204,G9EDC19257,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-18,LCV,Active,2
+VLT-0205,G9409E463B,DIR,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0206,G923B79948,NBY,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-07-08,LCV,Active,2
+VLT-0207,G91EA93BFE,GLA,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0208,G98B83C878,MAN,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2024-11-01,,41.2,43.1,2026-07-03,LCV,Active,3
+VLT-0209,G92B48A42D,CDF,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0210,G906CDBB7A,MAN,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-30,LCV,Active,1
+VLT-0211,G92E73DBE2,MAN,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0212,G92B866E44,DON,Electric van,Vauxhall Vivaro Electric,Electric,2022,False,False,2025-12-28,,43.1,43.1,,LCV,Active,3
+VLT-0213,G97CB7334F,GLA,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0214,G9E9D61301,NBY,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0215,G9E561C37A,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0216,G909F85827,BHM,Electric van,Mercedes-Benz eSprinter,Electric,2023,False,False,2024-11-01,,41.2,43.1,2026-07-08,LCV,Active,3
+VLT-0217,G96CA4FE22,THR,18t rigid,DAF CF 18t,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0218,G9F854A077,MAN,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-04,LCV,Active,2
+VLT-0219,G99C60C93A,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0220,G977B4CF8F,THR,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0221,G95B05565A,CDF,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0222,G97794B49B,NBY,7.5t rigid,DAF LF 180,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0223,G9732BCB1D,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0224,G9CF9B93A2,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0225,G9FDB51757,NBY,Large van (3.5t),Renault Master,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0226,G9E4A2C64D,NBY,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0227,G9513A0520,DIR,Large van (3.5t),Renault Master,Diesel,2020,False,False,2024-11-01,,41.2,43.1,2026-06-05,LCV,Active,2
+VLT-0228,G91FD01F43,BHM,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2024-11-01,,41.2,43.1,2026-06-18,LCV,Active,3
+VLT-0229,G992DB8D52,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0230,G9B09B5B3B,DON,18t rigid,DAF CF 18t,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0231,G95BF43FF6,HAY,Large van (3.5t),Ford Transit 350,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0232,G9E95D3BFF,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-06-11,LCV,Active,2
+VLT-0233,G925FBD536,SOU,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0234,G9FE4639E0,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0235,G9EE5E1844,HAY,7.5t rigid,Volvo FL,Diesel,2022,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0236,G9AFFDB0B5,GLA,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0237,G93F703D94,AVM,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0238,G918E6BD04,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0239,G94DE1EC48,GLA,Large van (3.5t),Renault Master,Diesel,2025,False,False,2024-11-01,,41.2,41.2,,LCV,Active,2
+VLT-0240,G9C276E839,CDF,7.5t rigid,Volvo FL,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0241,G92825256E,DIR,Small van,Citroen Berlingo,Diesel,2024,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0242,G9AF27577A,CDF,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0243,G9F71C66DE,HAY,Electric van,Ford E-Transit,Electric,2025,False,False,2024-11-01,2025-06-26,43.1,43.1,,LCV,Decommissioned,3
+VLT-0244,G96EA3853D,DON,44t artic tractor,DAF XF 480,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0245,G9BE46858C,BHM,7.5t rigid,Isuzu Forward N75,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-25,HGV,Active,4
+VLT-0246,G93B13FB4C,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0247,G9B5B69055,DIR,18t rigid,Volvo FE,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-10,HGV,Active,5
+VLT-0248,G9D1B657C0,DIR,Large van (3.5t),Ford Transit 350,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0249,G96DF27115,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-20,LCV,Active,2
+VLT-0250,G9B41AE295,BHM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0251,G97C28C3AF,NBY,Large van (3.5t),Ford Transit 350,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0252,G9EA52EB5C,THR,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0253,G95A645678,BHM,18t rigid,DAF CF 18t,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0254,G9AB966639,MAN,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0255,G914ACEC0B,AVM,18t rigid,Scania P280,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-25,HGV,Active,5
+VLT-0256,G96E1A5919,DON,Electric van,Mercedes-Benz eSprinter,Electric,2024,False,False,2024-11-01,2026-01-03,43.1,43.1,,LCV,Decommissioned,3
+VLT-0257,G94604EEBB,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2025,False,False,2024-11-01,2025-10-31,41.2,43.1,2026-06-25,LCV,Decommissioned,2
+VLT-0258,G9EEED17A9,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0259,G992166372,DON,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0260,G91EB4226D,GLA,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0261,G91DF2B469,AVM,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0262,G93758F4B9,LDS,Small van,Citroen Berlingo,Diesel,2020,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0263,G9B5802167,THR,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,41.2,43.1,2026-06-29,LCV,Active,2
+VLT-0264,G9720BAC96,GLA,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2025-09-22,,43.1,43.1,,LCV,Active,3
+VLT-0265,G930F1ED6D,GLA,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0266,G9B0BFE06E,HAY,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0267,G94897332C,THR,18t rigid,Scania P280,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0268,G99C2EFF2B,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0269,G9F2572BE4,LDS,Electric van,Vauxhall Vivaro Electric,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0270,G93FCABE73,THR,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0271,G9308A5B3B,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0272,G9AB6AF81E,MAN,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0273,G934872F3C,NBY,Small van,Citroen Berlingo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0274,G99AAA2924,CDF,Small van,Ford Transit Connect,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0275,G92CD4E63F,DON,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0276,G9EF8BC143,DIR,18t rigid,Volvo FE,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0277,G993943D4B,THR,7.5t rigid,Isuzu Forward N75,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0278,G914BEDA2E,SOU,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0279,G9C7854FCE,DIR,18t rigid,Scania P280,Diesel,2019,True,False,2025-06-28,,41.2,43.1,2026-06-14,HGV,Active,5
+VLT-0280,G9A0EC854E,LDS,7.5t rigid,Isuzu Forward N75,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0281,G9B0482AED,DON,Small van,Ford Transit Connect,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0282,G996A8F1B3,SOU,44t artic tractor,Volvo FH 460,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0283,G96982AD93,CDF,18t rigid,Volvo FE,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0284,G9502A0686,HAY,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0285,G902694434,AVM,18t rigid,Volvo FE,Diesel,2022,True,True,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0286,G9C2ADEB40,LDS,Large van (3.5t),Ford Transit 350,Diesel,2022,True,False,2024-11-01,,41.2,43.1,2026-07-08,LCV,Active,2
+VLT-0287,G9C5300EB6,GLA,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0288,G9110F63AC,LDS,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0289,G9A68D5224,LDS,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0290,G996FF3749,HAY,7.5t rigid,DAF LF 180,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-06-19,HGV,Active,4
+VLT-0291,G98278C603,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0292,G9C8D03943,GLA,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-20,LCV,Active,1
+VLT-0293,G9AF50692E,CDF,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0294,G939F67743,HAY,Large van (3.5t),Renault Master,Diesel,2023,False,False,2026-04-15,,43.1,43.1,,LCV,Active,2
+VLT-0295,G99D727354,MAN,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-25,LCV,Active,1
+VLT-0296,G9729B5FC7,NBY,Small van,Ford Transit Connect,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0297,G983E49D9D,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0298,G9F86A9D1B,BHM,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0299,G90B328FC9,GLA,7.5t rigid,DAF LF 180,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0300,G917EA0277,NBY,Electric van,Mercedes-Benz eSprinter,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0301,G984D6A8BD,SOU,Small van,Ford Transit Connect,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0302,G9BFCEA0E9,THR,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0303,G9CF5D1EE5,CDF,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,41.2,41.2,,LCV,Active,2
+VLT-0304,G9DA2F95D4,DON,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0305,G979C09181,DIR,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0306,G96F9C706C,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0307,G9921611C4,LDS,Electric van,Vauxhall Vivaro Electric,Electric,2025,False,False,2024-11-01,,41.2,43.1,2026-06-20,LCV,Active,3
+VLT-0308,G960300C31,LDS,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-07-04,LCV,Active,2
+VLT-0309,G9F07399B8,CDF,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0310,G91EDF1F1A,BHM,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0311,G9637186E2,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0312,G914B8319B,GLA,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0313,G985169894,AVM,44t artic tractor,Scania R450,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0314,G9AFD5FA21,DON,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-07-07,LCV,Active,2
+VLT-0315,G9596A9F3E,DON,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0316,G9B5E82F5A,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0317,G910CF62C9,MAN,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-23,LCV,Active,1
+VLT-0318,G9E5C2AB95,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0319,G91A71811A,HAY,Large van (3.5t),Renault Master,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0320,G90179ED30,AVM,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,2025-07-05,41.2,43.1,2026-06-05,LCV,Decommissioned,2
+VLT-0321,G9E13E895E,CDF,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0322,G996359E49,HAY,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2025-10-07,,43.1,43.1,,LCV,Active,2
+VLT-0323,G944593A2A,DIR,Small van,Ford Transit Connect,Diesel,2025,False,False,2024-11-01,,41.2,43.1,2026-07-07,LCV,Active,1
+VLT-0324,G962F7C6E5,MAN,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0325,G962FD10A9,LDS,44t artic tractor,Scania R450,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0326,G99D879D87,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,2025-11-10,43.1,43.1,,LCV,Decommissioned,2
+VLT-0327,G9BAE0C6C5,BHM,Large van (3.5t),Renault Master,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0328,G919A4B853,CDF,Large van (3.5t),Renault Master,Diesel,2020,False,False,2025-10-06,,43.1,43.1,,LCV,Active,2
+VLT-0329,G94214281B,DIR,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-30,LCV,Active,1
+VLT-0330,G98B9A4258,CDF,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-05-19,LCV,Active,2
+VLT-0331,G9EB43F42E,HAY,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-07-07,LCV,Active,2
+VLT-0332,G9DF765220,GLA,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,2026-08-16,41.2,43.1,2026-05-31,LCV,Decommissioned,2
+VLT-0333,G9A8815109,DIR,44t artic tractor,DAF XF 480,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0334,G9EC3B9ED7,GLA,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0335,G98FBF9D34,DON,18t rigid,Volvo FE,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0336,G90D9999CF,BHM,7.5t rigid,DAF LF 180,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0337,G950E772B0,GLA,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0338,G9FB99452A,MAN,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0339,G96D756595,THR,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0340,G94A8D8BC6,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0341,G973775F28,CDF,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0342,G97768AB3A,CDF,Small van,Citroen Berlingo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0343,G999891F6A,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0344,G93257C289,HAY,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-05-23,LCV,Active,2
+VLT-0345,G9611353D1,AVM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0346,G904839D7C,HAY,Small van,Ford Transit Connect,Diesel,2023,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0347,G93C14DDE8,HAY,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0348,G948B0552C,NBY,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0349,G98F66EADD,THR,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-29,LCV,Active,1
+VLT-0350,G96655F12E,BHM,Small van,Ford Transit Connect,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0351,G97B7AFE48,LDS,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,2026-10-29,43.1,43.1,,LCV,Decommissioned,1
+VLT-0352,G9B305695D,CDF,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-07-01,LCV,Active,2
+VLT-0353,G9E1DC6A73,AVM,44t artic tractor,Volvo FH 460,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,HGV,Active,6
+VLT-0354,G9C2F7DAEB,AVM,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0355,G93F675A30,DIR,7.5t rigid,DAF LF 180,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0356,G9E8FD66B4,BHM,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0357,G932057D8B,GLA,Small van,Vauxhall Combo Cargo,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0358,G998977BF0,BHM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-27,LCV,Active,2
+VLT-0359,G9982F0A54,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2025,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0360,G99599867F,BHM,7.5t rigid,Isuzu Forward N75,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0361,G903A268AD,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0362,G9978D52DA,HAY,Electric van,Mercedes-Benz eSprinter,Electric,2023,False,False,2024-11-01,,41.2,43.1,2026-05-20,LCV,Active,3
+VLT-0363,G9A088F0FD,GLA,Small van,Vauxhall Combo Cargo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0364,G961AD35EE,NBY,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0365,G9BABF5FF6,NBY,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0366,G9E5B6CE66,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0367,G9EE50C588,LDS,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0368,G92CA95ED4,DON,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0369,G9D551552C,CDF,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0370,G9F93A4507,HAY,7.5t rigid,Volvo FL,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0371,G9810FA972,DON,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,,41.2,41.2,,LCV,Active,1
+VLT-0372,G9ABF8E7CB,BHM,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,41.2,43.1,2026-07-08,LCV,Active,2
+VLT-0373,G9A95BE67E,DON,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2025-10-22,,43.1,43.1,,LCV,Active,2
+VLT-0374,G96FC8851C,CDF,18t rigid,DAF CF 18t,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0375,G9A604ABE3,GLA,Small van,Vauxhall Combo Cargo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0376,G971386B2E,DIR,Large van (3.5t),Renault Master,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0377,G97E22681E,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0378,G9ADAE2D53,CDF,7.5t rigid,Volvo FL,Diesel,2022,True,False,2024-11-01,2025-08-02,43.1,43.1,,HGV,Decommissioned,4
+VLT-0379,G9FDE0A2A1,NBY,Large van (3.5t),Renault Master,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0380,G9CD1E39A2,NBY,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0381,G995815F20,BHM,Electric van,Vauxhall Vivaro Electric,Electric,2022,False,False,2024-11-01,,41.2,43.1,2026-06-30,LCV,Active,3
+VLT-0382,G98A114124,HAY,Large van (3.5t),Renault Master,Diesel,2021,True,False,2024-11-01,,41.2,43.1,2026-06-04,LCV,Active,2
+VLT-0383,G9B1095715,THR,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0384,G92B1765F8,DIR,Electric van,Mercedes-Benz eSprinter,Electric,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0385,G9E43C74DB,BHM,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-08,LCV,Active,2
+VLT-0386,G928C54693,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-07-06,LCV,Active,2
+VLT-0387,G996E7DCE6,AVM,Electric van,Ford E-Transit,Electric,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0388,G9978E63F3,AVM,18t rigid,DAF CF 18t,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0389,G9C8161F02,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-09,LCV,Active,2
+VLT-0390,G957595F9B,SOU,7.5t rigid,DAF LF 180,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0391,G91F7734A7,DIR,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,2025-06-22,43.1,43.1,,LCV,Decommissioned,2
+VLT-0392,G94A911DFD,CDF,Small van,Ford Transit Connect,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-06-09,LCV,Active,1
+VLT-0393,G977CE3AB4,DIR,7.5t rigid,Volvo FL,Diesel,2021,True,True,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0394,G9046E40C9,DIR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0395,G9BF3EFE82,HAY,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-15,LCV,Active,2
+VLT-0396,G969D378A6,CDF,Large van (3.5t),Renault Master,Diesel,2020,False,False,2026-06-24,,43.1,43.1,,LCV,Active,2
+VLT-0397,G9C8A13B20,BHM,Small van,Ford Transit Connect,Diesel,2021,False,False,2026-03-12,,41.2,43.1,2026-05-31,LCV,Active,1
+VLT-0398,G99AC47712,DIR,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,,41.2,43.1,2026-07-08,LCV,Active,1
+VLT-0399,G9BF8ECA78,BHM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0400,G9B286B29C,DIR,Large van (3.5t),Renault Master,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0401,G938553D8A,AVM,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0402,G9403034E4,DIR,18t rigid,Volvo FE,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-23,HGV,Active,5
+VLT-0403,G9826D178C,CDF,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0404,G927277907,DIR,7.5t rigid,Volvo FL,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0405,G91A7B3F44,HAY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0406,G9D4B9322E,SOU,Electric van,Mercedes-Benz eSprinter,Electric,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0407,G9268FE36F,THR,Electric van,Ford E-Transit,Electric,2023,False,False,2025-04-07,,43.1,43.1,,LCV,Active,3
+VLT-0408,G950AE083A,GLA,18t rigid,Volvo FE,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0409,G97770DD16,THR,Electric van,Vauxhall Vivaro Electric,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0410,G9270110BD,NBY,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2026-02-21,,43.1,43.1,,LCV,Active,2
+VLT-0411,G907D81C76,DON,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-06-23,LCV,Active,2
+VLT-0412,G9E93113F9,SOU,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0413,G99A024382,BHM,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0414,G916A56A4E,AVM,Small van,Citroen Berlingo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0415,G9D14C2C5D,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0416,G9EB64F18F,DIR,Large van (3.5t),Renault Master,Diesel,2022,False,False,2025-10-30,,43.1,43.1,,LCV,Active,2
+VLT-0417,G98E293E6A,DIR,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0418,G953F14329,DIR,18t rigid,DAF CF 18t,Diesel,2020,True,True,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0419,G94CFDEFF9,THR,18t rigid,Volvo FE,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0420,G960E8A460,THR,18t rigid,DAF CF 18t,Diesel,2024,False,True,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0421,G9271AAACC,THR,Small van,Ford Transit Connect,Diesel,2024,False,False,2024-11-01,,41.2,43.1,2026-05-30,LCV,Active,1
+VLT-0422,G918CE9DAB,THR,7.5t rigid,DAF LF 180,Diesel,2020,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0423,G977CA059F,GLA,Electric van,Ford E-Transit,Electric,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0424,G97069056B,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,True,False,2024-11-01,,41.2,43.1,2026-06-15,LCV,Active,2
+VLT-0425,G9CA23DF41,SOU,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,2025-08-30,43.1,43.1,,LCV,Decommissioned,1
+VLT-0426,G90714BB2A,CDF,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0427,G959CB2065,HAY,7.5t rigid,Isuzu Forward N75,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0428,G95E10AA8E,AVM,Electric van,Vauxhall Vivaro Electric,Electric,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,3
+VLT-0429,G9092B8501,THR,18t rigid,Scania P280,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0430,G965EB4015,SOU,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0431,G908DCDB0E,BHM,7.5t rigid,Volvo FL,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0432,G91C0B7C04,GLA,Small van,Citroen Berlingo,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0433,G90B81D7D6,MAN,18t rigid,Volvo FE,Diesel,2019,False,False,2026-08-23,,41.2,43.1,2026-05-22,HGV,Active,5
+VLT-0434,G9DE961CBF,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0435,G92DE5D816,GLA,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0436,G90DD48EE0,AVM,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0437,G944B39F7E,CDF,Small van,Ford Transit Connect,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0438,G9A0D728A1,THR,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0439,G9E1637865,CDF,Large van (3.5t),Renault Master,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0440,G9D6F61563,DIR,7.5t rigid,Isuzu Forward N75,Diesel,2021,True,False,2025-01-10,,43.1,43.1,,HGV,Active,4
+VLT-0441,G9791AA86A,AVM,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,41.2,43.1,2026-06-01,LCV,Active,2
+VLT-0442,G98ABECDE6,THR,Large van (3.5t),Renault Master,Diesel,2020,False,False,2026-08-03,,43.1,43.1,,LCV,Active,2
+VLT-0443,G95F58020E,MAN,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0444,G9310B7814,SOU,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-07-05,LCV,Active,1
+VLT-0445,G9B97BE8DC,DON,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-05-31,LCV,Active,2
+VLT-0446,G96DA2762A,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0447,G936F801BA,SOU,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0448,G9FBE9D20F,GLA,Small van,Citroen Berlingo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0449,G9F374F08E,THR,18t rigid,Volvo FE,Diesel,2023,True,True,2024-11-01,,41.2,43.1,2026-06-24,HGV,Active,5
+VLT-0450,G913B359B8,AVM,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0451,G9E81E1D00,AVM,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-01,LCV,Active,2
+VLT-0452,G9AC7035D9,BHM,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0453,G936FC90A1,LDS,Small van,Vauxhall Combo Cargo,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0454,G992D2E9C8,BHM,Large van (3.5t),Renault Master,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0455,G90A3A50F3,NBY,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0456,G94DE762B5,DIR,7.5t rigid,DAF LF 180,Diesel,2023,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0457,G9ED67AB32,CDF,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0458,G96490A102,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-21,LCV,Active,2
+VLT-0459,G989A06DDD,AVM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2024,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0460,G9799F9543,SOU,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0461,G9977A59DC,HAY,Large van (3.5t),Renault Master,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0462,G9D15FE4DA,DIR,18t rigid,DAF CF 18t,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0463,G980FDEF03,LDS,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0464,G9CAC29924,LDS,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0465,G93D9D2650,GLA,Large van (3.5t),Ford Transit 350,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0466,G9607D4F86,HAY,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,41.2,43.1,2026-05-20,LCV,Active,1
+VLT-0467,G968169FC9,DON,Large van (3.5t),Renault Master,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0468,G90E91D4E5,THR,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0469,G9232303EF,CDF,Small van,Ford Transit Connect,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0470,G93F3E7E07,HAY,Large van (3.5t),Renault Master,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0471,G9DA0171EE,HAY,Large van (3.5t),Ford Transit 350,Diesel,2022,True,False,2025-11-16,,43.1,43.1,,LCV,Active,2
+VLT-0472,G93DA2A826,HAY,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0473,G97E2E6B6F,HAY,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,41.2,43.1,2026-07-06,LCV,Active,2
+VLT-0474,G90B535FFC,AVM,Large van (3.5t),Renault Master,Diesel,2020,False,False,2025-05-24,,43.1,43.1,,LCV,Active,2
+VLT-0475,G9002FBC8A,HAY,Small van,Citroen Berlingo,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-05-30,LCV,Active,1
+VLT-0476,G9861DAB7C,AVM,Small van,Ford Transit Connect,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0477,G9332A41B4,SOU,Large van (3.5t),Renault Master,Diesel,2025,True,False,2025-05-11,,43.1,43.1,,LCV,Active,2
+VLT-0478,G9BB694800,AVM,Large van (3.5t),Renault Master,Diesel,2025,False,False,2025-02-09,,43.1,43.1,,LCV,Active,2
+VLT-0479,G9C084D2A0,CDF,Small van,Citroen Berlingo,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0480,G94D34425A,CDF,Small van,Vauxhall Combo Cargo,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0481,G98536387C,GLA,Small van,Ford Transit Connect,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0482,G9981CB79C,GLA,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0483,G99CFFAF6A,DIR,Small van,Ford Transit Connect,Diesel,2022,False,False,2024-11-01,,41.2,43.1,2026-06-25,LCV,Active,1
+VLT-0484,G9E33F2A5B,BHM,Large van (3.5t),Ford Transit 350,Diesel,2022,False,False,2024-11-01,,41.2,41.2,,LCV,Active,2
+VLT-0485,G94CEC6E3C,NBY,18t rigid,DAF CF 18t,Diesel,2024,True,True,2024-11-01,,43.1,43.1,,HGV,Active,5
+VLT-0486,G9B48C2472,DIR,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,2026-03-19,43.1,43.1,,LCV,Decommissioned,2
+VLT-0487,G9D0465DBF,AVM,Large van (3.5t),Ford Transit 350,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0488,G94E5E4F08,MAN,Large van (3.5t),Ford Transit 350,Diesel,2021,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0489,G9142888D6,DON,Large van (3.5t),Ford Transit 350,Diesel,2023,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0490,G94C8FE17F,BHM,Large van (3.5t),Mercedes-Benz Sprinter 314,Diesel,2021,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0491,G9FCA6BE17,GLA,Large van (3.5t),Ford Transit 350,Diesel,2024,False,False,2024-11-01,2026-06-03,43.1,43.1,,LCV,Decommissioned,2
+VLT-0492,G935D84409,NBY,7.5t rigid,Isuzu Forward N75,Diesel,2022,True,False,2024-11-01,,43.1,43.1,,HGV,Active,4
+VLT-0493,G97EC56D6C,AVM,Small van,Vauxhall Combo Cargo,Diesel,2019,False,False,2024-11-01,,43.1,43.1,,LCV,Active,1
+VLT-0494,G99EEF7F57,DON,Large van (3.5t),Ford Transit 350,Diesel,2020,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0495,G96E7E1D0E,DON,44t artic tractor,Scania R450,Diesel,2022,False,False,2026-05-15,,43.1,43.1,,HGV,Active,6
+VLT-0496,G9ADDBEB61,SOU,Large van (3.5t),Renault Master,Diesel,2025,False,False,2024-11-01,,43.1,43.1,,LCV,Active,2
+VLT-0497,G9FCBAEB18,NBY,Electric van,Ford E-Transit,Electric,2023,False,False,2024-11-01,,41.2,43.1,2026-07-03,LCV,Active,3
+VLT-0498,G9208FB6BF,DIR,Small van,Ford Transit Connect,Diesel,2025,False,False,2025-09-10,,43.1,43.1,,LCV,Active,1
+VLT-0499,G9C8FF9B2B,LDS,7.5t rigid,DAF LF 180,Diesel,2021,True,True,2024-11-01,2026-02-16,41.2,43.1,2026-06-04,HGV,Decommissioned,4
+VLT-0500,G9EFB95FA2,SOU,Large van (3.5t),Ford Transit 350,Diesel,2020,True,False,2024-11-01,,43.1,43.1,,LCV,Active,2
